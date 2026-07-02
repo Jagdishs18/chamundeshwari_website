@@ -1,0 +1,2141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Chamundeshwari Gold Silver & Diamond | Premium Jewellery – Mysuru, Karnataka</title>
+  <meta name="description" content="Chamundeshwari Gold Silver & Diamond – Premium gold, silver & diamond jewellery in Mysuru, Karnataka. BIS hallmarked, 925 sterling silver, expert repairs."/>
+  <meta property="og:title" content="Chamundeshwari Gold Silver & Diamond | Premium Jewellery"/>
+  <meta property="og:type" content="website"/>
+  <link rel="canonical" href="https://chamundeshwarigold.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <style>
+    /* ============================================================
+       RESET & ROOT VARIABLES
+    ============================================================ */
+    *{margin:0;padding:0;box-sizing:border-box}
+    :root{
+      --gold:#B8963E;--gold-light:#D4AF6A;--gold-pale:#F5EDD6;--gold-dark:#8B6914;
+      --silver:#A8A9AD;--silver-light:#D4D5D9;--silver-pale:#F0F0F2;
+      --cream:#FDFAF4;--charcoal:#1A1A1A;--warm-gray:#6B6460;--off-white:#FAF8F3;
+      --border-gold:rgba(184,150,62,0.3);--border-gold-strong:rgba(184,150,62,0.6);
+      --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',sans-serif;
+      --nav-h:88px;--transition:0.35s ease;
+    }
+    body{font-family:var(--sans);background:var(--cream);color:var(--charcoal);line-height:1.6;overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    a{text-decoration:none;color:inherit}
+
+    /* ============================================================
+       SPLASH SCREEN - Clean Simple Animation
+    ============================================================ */
+    #splashscreen{
+      position:fixed;top:0;left:0;width:100%;height:100%;
+      z-index:10000;
+      background:radial-gradient(circle at center,#1a1208 0%,#0f0a05 100%);
+      display:flex;align-items:center;justify-content:center;
+      transition:opacity 0.8s ease, visibility 0.8s ease;
+    }
+    .splash-content{text-align:center;padding:40px}
+    .splash-logo-img{
+      width:200px;max-width:60vw;height:auto;
+      display:block;margin:0 auto 20px;
+      opacity:0;
+      animation:fadeScale 1s ease forwards 0.3s;
+    }
+    .splash-logo{
+      font-family:var(--serif);font-size:2.5rem;font-weight:600;
+      letter-spacing:0.08em;color:#FFD700;
+      opacity:0;
+      animation:fadeUp 0.8s ease forwards 0.6s;
+    }
+    .splash-logo span{
+      display:block;margin-top:6px;
+      font-size:0.75rem;font-weight:300;
+      letter-spacing:0.3em;color:rgba(255,255,255,0.7);
+    }
+    .splash-text{
+      margin-top:12px;color:rgba(255,255,255,0.4);
+      font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;
+      opacity:0;
+      animation:fadeUp 0.8s ease forwards 0.9s;
+    }
+    .splash-divider{
+      width:50px;height:1.5px;
+      background:linear-gradient(90deg,transparent,#d4af6a,transparent);
+      margin:16px auto;
+      opacity:0;
+      animation:fadeUp 0.6s ease forwards 0.8s;
+    }
+    .splash-hidden{opacity:0 !important;visibility:hidden !important;pointer-events:none}
+
+    @keyframes fadeScale{
+      0%{opacity:0;transform:scale(0.8)}
+      100%{opacity:1;transform:scale(1)}
+    }
+    @keyframes fadeUp{
+      0%{opacity:0;transform:translateY(15px)}
+      100%{opacity:1;transform:translateY(0)}
+    }
+
+    /* ============================================================
+       ANIMATIONS
+    ============================================================ */
+    @keyframes fadeUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes scaleIn{from{opacity:0;transform:scale(0.9)}to{opacity:1;transform:scale(1)}}
+    @keyframes slideInLeft{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes slideInRight{from{opacity:0;transform:translateX(50px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes glowPulse{0%,100%{box-shadow:0 0 5px rgba(184,150,62,0.3)}50%{box-shadow:0 0 20px rgba(184,150,62,0.6)}}
+    @keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+    @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(10px)}}
+
+    .fade-in{opacity:0;transform:translateY(28px);transition:opacity 0.7s ease,transform 0.7s ease}
+    .fade-in.visible{opacity:1;transform:translateY(0)}
+
+    .hero {
+      position: relative;
+    }
+    .hero-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+    .hero-pattern,
+    .hero-content,
+    .hero-stats,
+    .hero-scroll {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ============================================================
+       TYPOGRAPHY & COMMON ELEMENTS
+    ============================================================ */
+    .section-label{
+      font-family:var(--sans);font-size:0.75rem;font-weight:500;
+      letter-spacing:0.25em;text-transform:uppercase;
+      color:var(--gold);margin-bottom:1rem;
+    }
+    .section-title{
+      font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);
+      font-weight:600;margin-bottom:1rem;
+    }
+    .gold-divider{display:flex;align-items:center;gap:1rem;margin:1rem 0}
+    .gold-divider::before,.gold-divider::after{
+      content:'';flex:1;height:1px;
+      background:linear-gradient(90deg,transparent,var(--gold-light),transparent);
+    }
+    .gold-divider-diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);flex-shrink:0}
+
+    .btn-gold{
+      background:var(--gold);color:#fff;
+      padding:0.9rem 2.2rem;
+      font-size:0.78rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;
+      display:inline-block;border:none;cursor:pointer;
+      position:relative;overflow:hidden;
+      transition:all 0.4s ease;
+    }
+    .btn-gold::before{
+      content:'';position:absolute;top:0;left:-100%;
+      width:100%;height:100%;
+      background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent);
+      transition:left 0.5s;
+    }
+    .btn-gold:hover::before{left:100%}
+    .btn-gold:hover{transform:translateY(-3px);box-shadow:0 5px 20px rgba(184,150,62,0.4)}
+
+    .btn-outline-gold{
+      border:1px solid var(--border-gold-strong);color:var(--gold);
+      padding:0.75rem 1.8rem;
+      font-size:0.78rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;
+      display:inline-block;background:transparent;cursor:pointer;
+      transition:all 0.4s ease;
+    }
+    .btn-outline-gold:hover{background:var(--gold);color:#fff;transform:translateY(-2px)}
+
+    /* ============================================================
+       NAVBAR
+    ============================================================ */
+    #navbar{
+      position:fixed;top:0;left:0;right:0;
+      z-index:1000;
+      height:var(--nav-h);
+      display:flex;
+      flex-direction:row;
+      align-items:center;
+      justify-content:space-between;
+      padding:0 2.5rem;
+      transition:background 0.4s ease, box-shadow 0.4s ease, backdrop-filter 0.4s ease;
+      background: rgba(26, 18, 8, 0.88);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(212, 175, 106, 0.2);
+    }
+    #navbar.scrolled{
+      background:rgba(253,250,244,0.97);
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+      box-shadow:0 2px 24px rgba(184,150,62,0.13);
+      border-bottom-color: rgba(184,150,62,0.1);
+    }
+
+    .nav-logo{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      cursor:pointer;
+      flex-shrink:0;
+      text-decoration:none;
+    }
+    .nav-logo-img{
+      height:68px;
+      width:auto;
+      object-fit:contain;
+      display:block;
+    }
+    .nav-logo-text{
+      display:none;
+      flex-direction:column;
+      line-height:1.2;
+    }
+    .nav-logo-text .main{
+      font-family:var(--serif);
+      font-size:1.45rem;
+      font-weight:600;
+      color:#fff;
+    }
+    #navbar.scrolled .nav-logo-text .main{
+      color:var(--charcoal);
+    }
+    .nav-logo-text .sub{
+      font-size:0.6rem;
+      letter-spacing:0.3em;
+      text-transform:uppercase;
+      color:var(--gold-light);
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:1.8rem;
+    }
+    .nav-links a{
+      font-size:0.78rem;
+      font-weight:500;
+      letter-spacing:0.1em;
+      text-transform:uppercase;
+      position:relative;
+      padding-bottom:3px;
+      transition:color var(--transition);
+      white-space:nowrap;
+      color:rgba(255,255,255,0.85);
+    }
+    #navbar.scrolled .nav-links a{
+      color:var(--charcoal);
+    }
+    .nav-links a:hover{
+      color:var(--gold-light);
+    }
+    .nav-links a::after{
+      content:'';position:absolute;bottom:0;left:0;
+      width:0;height:1.5px;background:var(--gold-light);
+      transition:width var(--transition);
+    }
+    .nav-links a:hover::after,.nav-links a.active::after{width:100%}
+    .nav-links a.active{
+      color:var(--gold-light);
+    }
+    #navbar.scrolled .nav-links a.active{
+      color:var(--gold);
+    }
+
+    .nav-cta{
+      background:var(--gold) !important;
+      color:#fff !important;
+      padding:0.5rem 1.3rem !important;
+      border-radius:30px;
+      transition:background 0.3s ease, transform 0.3s ease !important;
+    }
+    .nav-cta::after{display:none !important}
+    .nav-cta:hover{
+      background:var(--gold-dark) !important;
+      transform:translateY(-2px) !important;
+    }
+    #navbar.scrolled .nav-cta{
+      color:#fff !important;
+    }
+
+    .hamburger{
+      display:none;
+      flex-direction:column;
+      gap:5px;
+      cursor:pointer;
+      padding:4px;
+      margin-left:auto;
+      flex-shrink:0;
+      z-index:1001;
+    }
+    .hamburger span{
+      width:26px;
+      height:2px;
+      background:#fff;
+      border-radius:2px;
+      display:block;
+      transition:all var(--transition);
+    }
+    #navbar.scrolled .hamburger span{
+      background:var(--charcoal);
+    }
+    .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+    .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+    .mobile-menu{
+      position:fixed;top:var(--nav-h);left:0;right:0;
+      background:rgba(26,18,8,0.95);
+      backdrop-filter:blur(12px);
+      -webkit-backdrop-filter:blur(12px);
+      z-index:999;
+      padding:1.5rem 2rem 2rem;
+      display:flex;
+      flex-direction:column;
+      gap:1.2rem;
+      transform:translateY(-110%);
+      transition:transform 0.4s cubic-bezier(0.4,0,0.2,1);
+      box-shadow:0 12px 32px rgba(0,0,0,0.25);
+    }
+    .mobile-menu.open{transform:translateY(0)}
+    .mobile-menu a{
+      font-size:1.05rem;
+      font-family:var(--serif);
+      font-weight:500;
+      color:rgba(255,255,255,0.9);
+      padding-bottom:0.8rem;
+      border-bottom:1px solid rgba(212,175,106,0.25);
+      transition:color var(--transition);
+    }
+    .mobile-menu a:last-child{border-bottom:none}
+    .mobile-menu a:hover{color:var(--gold-light)}
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    .hero{
+      height:100vh;min-height:700px;
+      position:relative;display:flex;align-items:center;overflow:hidden;
+    }
+    .hero-bg{
+      position:absolute;inset:0;
+      background:linear-gradient(135deg,#1A1208,#2C1F0A,#1A1A12);
+    }
+    .hero-pattern{
+      position:absolute;inset:0;opacity:0.05;
+      background-image:repeating-linear-gradient(45deg,var(--gold-light) 0,var(--gold-light) 1px,transparent 0,transparent 50%);
+      background-size:20px 20px;
+    }
+    .hero-content{
+      position:relative;z-index:2;
+      padding:0 2.5rem;max-width:820px;
+      margin-left:max(2.5rem,(100vw - 1300px)/2);
+    }
+    .hero-label{
+      font-size:0.72rem;letter-spacing:0.35em;text-transform:uppercase;
+      color:var(--gold-light);margin-bottom:1.5rem;
+      opacity:0;animation:slideInLeft 0.8s ease forwards 0.2s;
+    }
+    .hero-title{
+      font-family:var(--serif);font-size:clamp(3rem,8vw,7rem);
+      font-weight:600;color:#fff;line-height:1;
+      opacity:0;animation:fadeUp 0.8s ease forwards 0.4s;
+    }
+    .hero-title em{color:var(--gold-light);font-style:italic}
+    .hero-sub{
+      font-size:1rem;color:rgba(255,255,255,0.7);
+      max-width:480px;margin:1.5rem 0 2.5rem;
+      opacity:0;animation:fadeUp 0.8s ease forwards 0.6s;
+      line-height:1.75;
+    }
+    .hero-buttons{
+      display:flex;gap:1.2rem;flex-wrap:wrap;
+      opacity:0;animation:fadeUp 0.8s ease forwards 0.8s;
+    }
+    .hero-stats{
+      position:absolute;right:max(2.5rem,(100vw - 1300px)/2);bottom:4.5rem;
+      display:flex;gap:3rem;
+      opacity:0;animation:slideInRight 0.8s ease forwards 1s;
+    }
+    .hero-stat-num{
+      font-family:var(--serif);font-size:2.2rem;
+      font-weight:600;color:var(--gold-light);display:block;line-height:1;
+    }
+    .hero-stat-label{
+      font-size:0.65rem;letter-spacing:0.2em;
+      text-transform:uppercase;color:rgba(255,255,255,0.45);margin-top:4px;
+    }
+    .hero-scroll{
+      position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+      display:flex;flex-direction:column;align-items:center;gap:0.5rem;
+      color:rgba(255,255,255,0.4);font-size:0.65rem;letter-spacing:0.15em;
+      text-transform:uppercase;animation:bounce 2s infinite;
+    }
+    .hero-scroll-line{width:1px;height:44px;background:linear-gradient(to bottom,rgba(184,150,62,0.8),transparent)}
+
+    /* ============================================================
+       TICKER
+    ============================================================ */
+    .ticker{background:var(--gold);padding:0.75rem 0;overflow:hidden}
+    .ticker-inner{display:flex;animation:ticker 28s linear infinite;white-space:nowrap}
+    .ticker-item{
+      font-size:0.72rem;font-weight:500;letter-spacing:0.2em;
+      text-transform:uppercase;color:#fff;padding:0 2rem;flex-shrink:0;
+    }
+    .ticker-diamond{color:rgba(255,255,255,0.5);margin:0 0.5rem}
+
+    /* ============================================================
+       SECTIONS
+    ============================================================ */
+    .section{padding:6rem 2.5rem}
+    .section-inner{max-width:1300px;margin:0 auto}
+    .section-header{margin-bottom:4rem;text-align:center}
+    .section-header .section-sub{
+      font-size:1rem;color:var(--warm-gray);line-height:1.7;
+      max-width:600px;margin:0 auto;
+    }
+
+    /* ============================================================
+       CATEGORY CARDS
+    ============================================================ */
+    .categories-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+    .cat-card{
+      position:relative;overflow:hidden;aspect-ratio:3/4;
+      cursor:pointer;border-radius:12px;
+    }
+    .cat-card-bg{
+      position:absolute;inset:0;background-size:cover;background-position:center;
+      transition:transform 0.7s cubic-bezier(0.2,0.9,0.4,1.1);
+    }
+    .cat-card:hover .cat-card-bg{transform:scale(1.08)}
+    .cat-card-overlay{
+      position:absolute;inset:0;
+      background:linear-gradient(to top,rgba(10,7,2,0.88) 0%,rgba(10,7,2,0.05) 60%);
+    }
+    .cat-card-content{position:absolute;bottom:0;left:0;right:0;padding:2rem;color:#fff}
+    .cat-card-label{font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold-light);margin-bottom:0.4rem}
+    .cat-card-title{font-family:var(--serif);font-size:1.8rem;font-weight:600;margin-bottom:0.6rem}
+    .cat-card-link{
+      font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;
+      color:var(--gold-light);display:flex;align-items:center;gap:0.5rem;
+      opacity:0;transform:translateY(8px);transition:all var(--transition);
+    }
+    .cat-card-link::after{content:'→'}
+    .cat-card:hover .cat-card-link{opacity:1;transform:translateY(0)}
+
+    /* ============================================================
+       PRODUCTS GRID
+    ============================================================ */
+    .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:2rem}
+    .product-card{cursor:pointer;transition:transform 0.4s ease}
+    .product-card:hover{transform:translateY(-8px)}
+    .product-img-wrap{
+      position:relative;overflow:hidden;aspect-ratio:1;
+      background:var(--gold-pale);margin-bottom:1.2rem;
+      border-radius:12px;transition:box-shadow 0.4s ease;
+    }
+    .product-card:hover .product-img-wrap{box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+    .product-img{
+      width:100%;height:100%;object-fit:cover;
+      transition:transform 0.6s ease;display:block;
+    }
+    .product-card:hover .product-img{transform:scale(1.06)}
+    .product-img-fallback{
+      position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+      font-size:3.5rem;background:linear-gradient(135deg,var(--gold-pale),#EDE0C4);
+      z-index:0;
+    }
+    .product-img{position:relative;z-index:1}
+    .product-badge{
+      position:absolute;top:1rem;left:1rem;
+      background:var(--gold);color:#fff;
+      font-size:0.65rem;font-weight:600;padding:0.3rem 0.8rem;
+      border-radius:20px;z-index:2;letter-spacing:0.06em;
+    }
+    .product-actions{
+      position:absolute;inset:0;
+      display:flex;align-items:center;justify-content:center;
+      background:rgba(26,18,8,0.45);
+      opacity:0;transition:opacity var(--transition);z-index:3;
+    }
+    .product-card:hover .product-actions{opacity:1}
+    .product-action-btn{
+      background:var(--cream);color:var(--charcoal);
+      padding:0.65rem 1.5rem;font-size:0.72rem;font-weight:500;
+      letter-spacing:0.12em;text-transform:uppercase;
+      cursor:pointer;border:none;font-family:var(--sans);
+      transition:all var(--transition);border-radius:4px;
+    }
+    .product-action-btn:hover{background:var(--gold);color:#fff}
+    .product-name{font-family:var(--serif);font-size:1.1rem;font-weight:500;margin-bottom:0.3rem}
+    .product-meta{font-size:0.78rem;color:var(--warm-gray);letter-spacing:0.04em}
+    .product-weight{font-size:0.8rem;color:var(--warm-gray);margin-top:0.2rem}
+
+    /* ============================================================
+       COLLECTION STRIP
+    ============================================================ */
+    .collection-strip{display:grid;grid-template-columns:1fr 1fr;min-height:500px}
+    .collection-strip-panel{padding:5rem 3rem;display:flex;flex-direction:column;justify-content:center}
+    .gold-panel{background:linear-gradient(135deg,#1A1208,#2C1F0A)}
+    .silver-panel{background:linear-gradient(135deg,#1A1A1F,#2A2A32)}
+
+    /* ============================================================
+       HERITAGE GRID
+    ============================================================ */
+    .heritage-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+    .heritage-img{
+      aspect-ratio:4/5;
+      background:linear-gradient(135deg,var(--gold-pale),#EDE0C4);
+      display:flex;align-items:center;justify-content:center;
+      position:relative;overflow:hidden;border-radius:8px;
+    }
+    .heritage-img::after{content:'';position:absolute;inset:0;border:1px solid var(--border-gold);border-radius:8px;pointer-events:none}
+    .heritage-img img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+
+    /* ============================================================
+       TESTIMONIALS
+    ============================================================ */
+    .testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+    .testimonial-card{
+      background:var(--off-white);padding:2.5rem;
+      border:1px solid var(--border-gold);border-radius:12px;
+      position:relative;transition:transform 0.4s ease,box-shadow 0.4s ease;
+    }
+    .testimonial-card:hover{transform:translateY(-6px);box-shadow:0 12px 32px rgba(0,0,0,0.08)}
+    .testimonial-card::before{
+      content:'"';font-family:var(--serif);font-size:6rem;
+      color:var(--gold-light);position:absolute;top:-1rem;left:1.5rem;opacity:0.28;line-height:1;
+    }
+    .stars{color:var(--gold);margin-bottom:1rem;font-size:1rem;letter-spacing:2px}
+    .testimonial-text{
+      font-family:var(--serif);font-size:1.05rem;
+      font-style:italic;margin-bottom:1.5rem;color:var(--charcoal);line-height:1.7;
+    }
+    .testimonial-author{
+      font-size:0.8rem;font-weight:600;letter-spacing:0.1em;
+      text-transform:uppercase;color:var(--warm-gray);
+    }
+
+    /* ============================================================
+       WHY US
+    ============================================================ */
+    .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+    .why-card{
+      padding:2.5rem 2rem;border:1px solid var(--border-gold);
+      text-align:center;border-radius:12px;
+      background:var(--cream);
+      transition:all 0.4s ease;
+    }
+    .why-card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 12px 32px rgba(0,0,0,0.08);
+      background:var(--off-white);
+    }
+    .why-icon{font-size:2.5rem;margin-bottom:1.5rem}
+    .why-title{font-family:var(--serif);font-size:1.2rem;margin-bottom:0.75rem;font-weight:600}
+    .why-desc{font-size:0.88rem;color:var(--warm-gray);line-height:1.6}
+
+    /* ============================================================
+       PAGE HERO (inner pages)
+    ============================================================ */
+    .page-hero{
+      height:300px;display:flex;align-items:flex-end;
+      padding:3rem 2.5rem;position:relative;overflow:hidden;
+      background:linear-gradient(135deg,#1A1208,#2C1F0A);
+    }
+    .page-hero-pattern{
+      position:absolute;inset:0;opacity:0.06;
+      background-image:repeating-linear-gradient(45deg,var(--gold-light) 0,var(--gold-light) 1px,transparent 0,transparent 50%);
+      background-size:20px 20px;
+    }
+    .page-hero-content{position:relative;z-index:2;max-width:1300px;margin:0 auto;width:100%}
+    .breadcrumb{
+      font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;
+      color:rgba(255,255,255,0.45);margin-bottom:0.75rem;
+    }
+    .breadcrumb a{color:var(--gold-light);cursor:pointer;transition:color var(--transition)}
+    .breadcrumb a:hover{color:#fff}
+    .breadcrumb-sep{margin:0 0.6rem;opacity:0.4}
+    .page-hero h1{
+      font-family:var(--serif);font-size:clamp(2.2rem,5vw,4rem);
+      font-weight:600;color:#fff;
+    }
+
+    /* ============================================================
+       FILTER BAR
+    ============================================================ */
+    .filter-bar{display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:3rem}
+    .filter-btn{
+      padding:0.55rem 1.4rem;font-size:0.75rem;font-weight:500;
+      letter-spacing:0.1em;text-transform:uppercase;
+      border:1px solid var(--border-gold);background:transparent;
+      color:var(--warm-gray);cursor:pointer;border-radius:30px;
+      transition:all var(--transition);
+    }
+    .filter-btn.active,.filter-btn:hover{
+      background:var(--gold);color:#fff;border-color:var(--gold);
+      transform:translateY(-2px);box-shadow:0 4px 12px rgba(184,150,62,0.3);
+    }
+
+    /* ============================================================
+       CONTACT
+    ============================================================ */
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+    .contact-form-group{margin-bottom:1.5rem}
+    .contact-label{
+      display:block;font-size:0.75rem;font-weight:500;
+      letter-spacing:0.1em;text-transform:uppercase;
+      color:var(--warm-gray);margin-bottom:0.5rem;
+    }
+    .contact-input{
+      width:100%;border:1px solid var(--border-gold);
+      background:var(--off-white);padding:0.85rem 1rem;
+      font-size:0.95rem;font-family:var(--sans);color:var(--charcoal);
+      outline:none;transition:border-color var(--transition);border-radius:6px;
+    }
+    .contact-input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,150,62,0.1)}
+    textarea.contact-input{resize:vertical;min-height:130px}
+    .contact-info-item{
+      display:flex;gap:1rem;margin-bottom:1.5rem;
+      padding-bottom:1.5rem;border-bottom:1px solid var(--border-gold);
+    }
+    .contact-info-item:last-of-type{border-bottom:none}
+    .contact-info-icon{font-size:1.4rem;color:var(--gold);flex-shrink:0;margin-top:2px}
+    .contact-info-title{
+      font-size:0.75rem;font-weight:600;letter-spacing:0.1em;
+      text-transform:uppercase;color:var(--warm-gray);margin-bottom:0.25rem;
+    }
+    .contact-info-val{font-family:var(--serif);font-size:1.05rem;line-height:1.5}
+    .map-wrap{margin-top:1.5rem;border:1px solid var(--border-gold);border-radius:10px;overflow:hidden}
+    .map-wrap iframe{width:100%;height:280px;border:none;display:block}
+
+    /* ============================================================
+       INSTAGRAM GRID
+    ============================================================ */
+    .instagram-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+    .insta-cell{
+      aspect-ratio:1;overflow:hidden;position:relative;cursor:pointer;
+      background:linear-gradient(135deg,var(--gold-pale),#EDE0C4);
+    }
+    .insta-cell img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease;display:block}
+    .insta-cell:hover img{transform:scale(1.08)}
+    .insta-cell::after{
+      content:'';position:absolute;inset:0;
+      background:rgba(184,150,62,0);transition:background var(--transition);
+    }
+    .insta-cell:hover::after{background:rgba(184,150,62,0.35)}
+    .insta-cell-emoji{
+      position:absolute;inset:0;display:flex;align-items:center;
+      justify-content:center;font-size:2.2rem;z-index:0;
+    }
+
+    /* ============================================================
+       POLICY PAGES
+    ============================================================ */
+    .policy-page{max-width:900px;margin:0 auto;padding:4rem 2rem}
+    .policy-page h1{
+      font-family:var(--serif);font-size:2.5rem;color:var(--gold);
+      margin-bottom:0.5rem;border-bottom:2px solid var(--gold-light);padding-bottom:1rem;
+    }
+    .policy-date{color:var(--gold);font-size:0.85rem;margin:0.5rem 0 2rem}
+    .policy-page h2{font-family:var(--serif);font-size:1.5rem;margin:2.5rem 0 1rem;color:var(--charcoal)}
+    .policy-page h3{font-family:var(--serif);font-size:1.2rem;margin:1.5rem 0 0.75rem}
+    .policy-page p{color:var(--warm-gray);line-height:1.85;margin-bottom:1rem;font-size:0.95rem}
+    .policy-page ul,.policy-page ol{color:var(--warm-gray);margin:0.75rem 0 1rem 1.75rem}
+    .policy-page li{margin-bottom:0.5rem;font-size:0.95rem;line-height:1.7}
+
+    /* ============================================================
+       PRODUCT MODAL
+    ============================================================ */
+    #product-modal{
+      position:fixed;inset:0;z-index:2000;
+      display:none;align-items:center;justify-content:center;
+      padding:1rem;
+      background:rgba(0,0,0,0.72);
+      backdrop-filter:blur(6px);
+    }
+    #product-modal.open{display:flex}
+    .modal-box{
+      background:var(--cream);max-width:700px;width:100%;
+      max-height:90vh;overflow-y:auto;border-radius:16px;
+      position:relative;box-shadow:0 24px 60px rgba(0,0,0,0.35);
+    }
+    .modal-close{
+      position:absolute;top:1rem;right:1rem;font-size:1.4rem;
+      color:var(--warm-gray);cursor:pointer;z-index:10;
+      background:none;border:none;width:36px;height:36px;
+      display:flex;align-items:center;justify-content:center;
+      border-radius:50%;transition:all var(--transition);
+    }
+    .modal-close:hover{background:var(--gold-pale);color:var(--charcoal)}
+    .modal-body{padding:2.5rem}
+    .modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+    .modal-img-wrap{
+      aspect-ratio:1;border-radius:12px;overflow:hidden;
+      background:var(--gold-pale);position:relative;
+    }
+    .modal-img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+    .modal-img-fallback{
+      position:absolute;inset:0;display:flex;
+      align-items:center;justify-content:center;font-size:6rem;
+    }
+    .modal-tag{
+      font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;
+      color:var(--gold);margin-bottom:0.5rem;
+    }
+    .modal-title{font-family:var(--serif);font-size:1.8rem;font-weight:600;margin-bottom:1.2rem}
+    .modal-spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+    .modal-spec{background:var(--gold-pale);padding:1rem;text-align:center;border-radius:8px}
+    .modal-spec-label{font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--warm-gray);margin-bottom:0.3rem}
+    .modal-spec-val{font-family:var(--serif);font-size:1.2rem;font-weight:600}
+    .modal-desc{color:var(--warm-gray);line-height:1.7;margin-bottom:2rem;font-size:0.95rem}
+    .modal-actions{display:flex;gap:1rem;flex-wrap:wrap}
+    .modal-note{font-size:0.75rem;color:var(--warm-gray);margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--border-gold)}
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer{background:var(--charcoal);color:rgba(255,255,255,0.65);padding:5rem 2.5rem 2rem}
+    .footer-inner{max-width:1300px;margin:0 auto}
+    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+    .footer-logo-wrap{display:flex;align-items:center;gap:12px;margin-bottom:1rem;cursor:pointer}
+    .footer-logo-img{height:56px;width:auto;object-fit:contain;border-radius:50%;min-width:56px}
+    .footer-logo-text{display:flex;flex-direction:column;line-height:1.2}
+    .footer-logo-name{font-family:var(--serif);font-size:1.35rem;font-weight:600;color:#fff}
+    .footer-logo-tag{font-size:0.58rem;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);margin-top:2px}
+    .footer-brand p{font-size:0.88rem;line-height:1.7;margin-top:0.5rem}
+    .footer-heading{font-size:0.72rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);margin-bottom:1.25rem}
+    .footer-links{display:flex;flex-direction:column;gap:0.6rem}
+    .footer-links a{font-size:0.88rem;color:rgba(255,255,255,0.55);transition:color var(--transition);cursor:pointer}
+    .footer-links a:hover{color:var(--gold-light)}
+    .footer-bottom{
+      border-top:1px solid rgba(255,255,255,0.08);
+      padding-top:2rem;display:flex;justify-content:space-between;
+      align-items:center;flex-wrap:wrap;gap:1rem;
+    }
+    .footer-bottom p{font-size:0.8rem}
+    .social-links{display:flex;gap:0.75rem;margin-top:1.25rem}
+    .social-link{
+      width:36px;height:36px;border:1px solid rgba(255,255,255,0.15);
+      display:flex;align-items:center;justify-content:center;
+      border-radius:50%;cursor:pointer;font-size:1rem;
+      transition:all var(--transition);
+    }
+    .social-link:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
+
+    /* ============================================================
+       FLOATING BUTTONS
+    ============================================================ */
+    #whatsapp-btn{
+      position:fixed;bottom:2rem;right:2rem;z-index:999;
+      background:#25D366;color:#fff;
+      width:58px;height:58px;border-radius:50%;
+      display:flex;align-items:center;justify-content:center;
+      font-size:1.6rem;text-decoration:none;
+      box-shadow:0 4px 20px rgba(37,211,102,0.45);
+      animation:glowPulse 2.5s infinite;
+      transition:transform var(--transition);
+    }
+    #whatsapp-btn:hover{transform:scale(1.12)}
+    #back-top{
+      position:fixed;bottom:6.8rem;right:2rem;z-index:999;
+      background:var(--gold);color:#fff;
+      width:42px;height:42px;border-radius:50%;
+      display:flex;align-items:center;justify-content:center;
+      cursor:pointer;border:none;font-size:1.1rem;
+      opacity:0;pointer-events:none;
+      transition:opacity var(--transition),transform var(--transition);
+    }
+    #back-top.visible{opacity:1;pointer-events:all}
+    #back-top:hover{transform:translateY(-3px);background:var(--gold-dark)}
+
+    /* ============================================================
+       MISSION / ABOUT CARDS
+    ============================================================ */
+    .mission-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+    .mission-card{
+      padding:3rem;border:1px solid var(--border-gold);
+      border-radius:12px;position:relative;overflow:hidden;
+    }
+    .mission-card::after{
+      content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--gold);
+    }
+    .mission-card h3{font-family:var(--serif);font-size:1.5rem;margin-bottom:1rem}
+    .mission-card p{color:var(--warm-gray);line-height:1.7}
+    .mission-num{
+      font-family:var(--serif);font-size:4rem;font-weight:600;
+      color:var(--gold);opacity:0.12;position:absolute;top:1rem;right:1.5rem;line-height:1;
+    }
+
+    /* ============================================================
+       TIMELINE
+    ============================================================ */
+    .timeline{display:flex;flex-direction:column;gap:2.5rem}
+    .timeline-item{display:flex;gap:1.5rem}
+    .timeline-year{
+      font-family:var(--serif);font-size:1.5rem;
+      font-weight:600;color:var(--gold);min-width:70px;line-height:1;
+    }
+    .timeline-body h4{font-family:var(--serif);font-size:1.1rem;margin-bottom:0.35rem}
+    .timeline-body p{font-size:0.9rem;color:var(--warm-gray);line-height:1.6}
+
+    /* ============================================================
+       SCROLL REVEAL
+    ============================================================ */
+    .reveal{opacity:0;transform:translateY(32px);transition:opacity 0.7s ease,transform 0.7s ease}
+    .reveal.shown{opacity:1;transform:translateY(0)}
+    .reveal-left{opacity:0;transform:translateX(-40px);transition:opacity 0.7s ease,transform 0.7s ease}
+    .reveal-left.shown{opacity:1;transform:translateX(0)}
+    .reveal-right{opacity:0;transform:translateX(40px);transition:opacity 0.7s ease,transform 0.7s ease}
+    .reveal-right.shown{opacity:1;transform:translateX(0)}
+
+    /* ============================================================
+       RESPONSIVE — TABLET
+    ============================================================ */
+    @media(max-width:1100px){
+      .footer-grid{grid-template-columns:1fr 1fr}
+      .why-grid{grid-template-columns:repeat(2,1fr)}
+      .testimonials-grid{grid-template-columns:1fr 1fr}
+      .categories-grid{grid-template-columns:1fr 1fr}
+      .instagram-grid{grid-template-columns:repeat(4,1fr)}
+      .heritage-grid{grid-template-columns:1fr}
+      .modal-grid{grid-template-columns:1fr}
+    }
+
+    /* ============================================================
+       RESPONSIVE — MOBILE  (≤ 768px)
+    ============================================================ */
+    @media(max-width:768px){
+      :root{--nav-h:70px}
+      #navbar{padding:0 1.5rem}
+      .nav-links{display:none !important}
+      .hamburger{display:flex}
+      .section{padding:4rem 1.5rem}
+      .categories-grid{grid-template-columns:1fr}
+      .collection-strip{grid-template-columns:1fr}
+      .testimonials-grid{grid-template-columns:1fr}
+      .why-grid{grid-template-columns:1fr 1fr}
+      .footer-grid{grid-template-columns:1fr}
+      .footer-bottom{flex-direction:column;text-align:center}
+      .contact-grid{grid-template-columns:1fr}
+      .mission-grid{grid-template-columns:1fr}
+      .heritage-grid{grid-template-columns:1fr}
+      .instagram-grid{grid-template-columns:repeat(3,1fr)}
+      .hero-stats{display:none}
+      .hero-title{font-size:clamp(2.8rem,10vw,5rem)}
+      .page-hero{height:240px;padding:2rem 1.5rem}
+      .collection-strip-panel{padding:3rem 1.5rem}
+      .modal-grid{grid-template-columns:1fr}
+      .modal-body{padding:1.5rem}
+      .nav-logo-img{height:52px}
+    }
+
+    /* ============================================================
+       RESPONSIVE — SMALL MOBILE  (≤ 480px)
+    ============================================================ */
+    @media(max-width:480px){
+      .why-grid{grid-template-columns:1fr}
+      .hero-buttons{flex-direction:column;align-items:flex-start}
+      .instagram-grid{grid-template-columns:repeat(2,1fr)}
+      .filter-bar{gap:0.5rem}
+      .products-grid{grid-template-columns:repeat(2,1fr);gap:1rem}
+      .product-name{font-size:0.95rem}
+      .modal-spec-grid{grid-template-columns:1fr 1fr}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     SPLASH SCREEN
+══════════════════════════════════════════════════ -->
+<div id="splashscreen">
+  <div class="splash-content">
+    <img
+      class="splash-logo-img"
+      src="assets/logo.png"
+      alt="Chamundeshwari Gold Silver & Diamond"
+      onerror="this.style.display='none'"
+    />
+    <div class="splash-logo">
+      CHAMUNDESHWARI
+      <span>Gold · Silver · Diamond</span>
+    </div>
+    <div class="splash-divider"></div>
+    <div class="splash-text">Mysuru · Karnataka</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<nav id="navbar">
+
+  <div class="nav-logo" onclick="navigate('home')" role="link" tabindex="0"
+       aria-label="Chamundeshwari Gold Silver & Diamond – Home">
+    <img
+      class="nav-logo-img"
+      src="assets/logo.png"
+      alt="Chamundeshwari Gold Silver & Diamond"
+      onerror="this.style.display='none'; document.querySelector('.nav-logo-text').style.display='flex'"
+    />
+    <div class="nav-logo-text">
+      <span class="main">Chamundeshwari</span>
+      <span class="sub">Gold · Silver · Diamond</span>
+    </div>
+  </div>
+
+  <div class="nav-links" id="navLinks">
+    <a onclick="navigate('home')"         id="nl-home">Home</a>
+    <a onclick="navigate('about')"        id="nl-about">About</a>
+    <a onclick="navigate('collections')"  id="nl-collections">Collections</a>
+    <a onclick="navigate('gold')"         id="nl-gold">Gold</a>
+    <a onclick="navigate('silver')"       id="nl-silver">Silver</a>
+    <a onclick="navigate('diamond')"      id="nl-diamond">Diamond</a>
+    <a onclick="navigate('new-arrivals')" id="nl-new-arrivals">New Arrivals</a>
+    <a onclick="navigate('heritage')"     id="nl-heritage">Heritage</a>
+    <a onclick="navigate('contact')" class="nav-cta" id="nl-contact">Contact</a>
+  </div>
+
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()"
+       role="button" tabindex="0" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+</nav>
+
+<!-- Mobile slide-down menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a onclick="navigate('home');closeMenu()">🏠 Home</a>
+  <a onclick="navigate('about');closeMenu()">📖 About Us</a>
+  <a onclick="navigate('collections');closeMenu()">💎 Collections</a>
+  <a onclick="navigate('gold');closeMenu()">🥇 Gold Jewellery</a>
+  <a onclick="navigate('silver');closeMenu()">🪙 Silver Jewellery</a>
+  <a onclick="navigate('diamond');closeMenu()">💎 Diamond Jewellery</a>
+  <a onclick="navigate('new-arrivals');closeMenu()">✨ New Arrivals</a>
+  <a onclick="navigate('heritage');closeMenu()">🏛️ Heritage</a>
+  <a onclick="navigate('contact');closeMenu()">📍 Contact Us</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGES CONTAINER
+══════════════════════════════════════════════════ -->
+<div id="pages">
+
+  <!-- ════ HOME ════ -->
+  <div id="page-home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" style="background-image: url('assets/bg3.jpeg'); background-size: cover; background-position: center; background-repeat: no-repeat;"></div>
+      <div class="hero-pattern"></div>
+      <div class="hero-content">
+        <div class="hero-label" style="font-size: 1.2rem; letter-spacing: 3px; font-weight: 500; font-family: 'Poppins', 'Montserrat', sans-serif; color: #d4af6a; text-transform: uppercase;">Mysuru's Premier Jewellery House</div>
+        <h1 class="hero-title" style="font-family: 'Playfair Display', 'Cormorant Garamond', serif;">Where Gold<br>Meets <em style="color: #d4af6a; font-style: italic;">Elegance</em></h1>
+        <p class="hero-sub" style="font-size: 1.2rem; line-height: 1.6; font-family: 'Poppins', 'Montserrat', sans-serif; font-weight: 400; color: rgba(255,255,255,0.9); max-width: 600px;">Discover exquisite handcrafted jewellery — from timeless bridal sets to contemporary diamond pieces, each creation telling its own story of heritage and beauty.</p>
+        <div class="hero-buttons">
+          <a class="btn-gold" onclick="navigate('collections')" style="font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 1rem;">Explore Collections</a>
+          <a class="btn-outline-gold" style="color:var(--gold-light); border-color:rgba(212,175,106,0.6); font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 1rem;" onclick="navigate('contact')">Visit Our Store</a>
+        </div>
+      </div>
+      <div class="hero-stats" style="font-family: 'Poppins', 'Montserrat', sans-serif;">
+        <div><span class="hero-stat-num" style="font-size: 2rem; font-weight: 700; color: #d4af6a; display: block;">35+</span><div class="hero-stat-label" style="font-size: 0.9rem; letter-spacing: 1px; color: rgba(255,255,255,0.8);">Years of Legacy</div></div>
+        <div><span class="hero-stat-num" style="font-size: 2rem; font-weight: 700; color: #d4af6a; display: block;">5000+</span><div class="hero-stat-label" style="font-size: 0.9rem; letter-spacing: 1px; color: rgba(255,255,255,0.8);">Happy Families</div></div>
+        <div><span class="hero-stat-num" style="font-size: 2rem; font-weight: 700; color: #d4af6a; display: block;">BIS</span><div class="hero-stat-label" style="font-size: 0.9rem; letter-spacing: 1px; color: rgba(255,255,255,0.8);">Hallmarked Gold</div></div>
+      </div>
+      <div class="hero-scroll"><div class="hero-scroll-line"></div><span style="font-family: 'Poppins', sans-serif; font-size: 0.8rem; letter-spacing: 2px;">Scroll</span></div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker"><div class="ticker-inner" id="tickerInner"></div></div>
+
+    <!-- Featured Categories -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Our Collections</div>
+          <h2 class="section-title">Crafted for Every Occasion</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">From intimate daily wear to grand bridal ensembles — find the perfect piece to celebrate every milestone.</p>
+        </div>
+        <div class="categories-grid" id="homeCategories"></div>
+      </div>
+    </section>
+
+    <!-- Gold Preview -->
+    <section class="section" style="background:var(--off-white)">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Premium Gold</div>
+          <h2 class="section-title">Gold Collection</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">BIS hallmarked gold jewellery crafted with traditional artistry and modern design sensibility.</p>
+        </div>
+        <div class="products-grid" id="homeGoldGrid"></div>
+        <div style="text-align:center;margin-top:3rem">
+          <a class="btn-outline-gold" onclick="navigate('gold')">View All Gold Jewellery →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Silver Preview -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">925 Sterling Silver</div>
+          <h2 class="section-title">Silver Collection</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">Pure 925 silver crafted into timeless pieces — from everyday elegance to ceremonial grandeur.</p>
+        </div>
+        <div class="products-grid" id="homeSilverGrid"></div>
+        <div style="text-align:center;margin-top:3rem">
+          <a class="btn-outline-gold" onclick="navigate('silver')">View All Silver Jewellery →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diamond Preview -->
+    <section class="section" style="background:var(--gold-pale)">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Diamond Collection</div>
+          <h2 class="section-title">Diamond Jewellery</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">Exquisite diamond pieces that capture the brilliance of your special moments.</p>
+        </div>
+        <div class="products-grid" id="homeDiamondGrid"></div>
+        <div style="text-align:center;margin-top:3rem">
+          <a class="btn-outline-gold" onclick="navigate('diamond')">View All Diamond Jewellery →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Strip -->
+    <div class="collection-strip">
+      <div class="collection-strip-panel gold-panel">
+        <div class="section-label" style="color:var(--gold-light)">18K · 22K · 24K Gold</div>
+        <h2 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:#fff;margin-bottom:1rem;font-weight:600">Gold That<br>Tells Your Story</h2>
+        <p style="color:rgba(255,255,255,0.6);margin-bottom:2rem;line-height:1.7">From delicate everyday chains to opulent bridal sets — our gold jewellery carries the promise of timeless elegance.</p>
+        <a class="btn-gold" onclick="navigate('gold')" style="width:fit-content">Shop Gold →</a>
+      </div>
+      <div class="collection-strip-panel silver-panel">
+        <div class="section-label" style="color:var(--silver-light)">Pure 925 Sterling Silver</div>
+        <h2 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);color:#fff;margin-bottom:1rem;font-weight:600">Silver of<br>Sublime <em style="color:var(--silver-light)">Purity</em></h2>
+        <p style="color:rgba(255,255,255,0.6);margin-bottom:2rem;line-height:1.7">Anklets that jingle softly, idols that inspire devotion, and gifts that carry blessings.</p>
+        <a onclick="navigate('silver')" style="display:inline-block;width:fit-content;background:var(--silver-light);color:var(--charcoal);padding:0.9rem 2.2rem;font-size:0.78rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;transition:all 0.4s ease">Shop Silver →</a>
+      </div>
+    </div>
+
+    <!-- New Arrivals Preview -->
+    <section class="section" style="background:var(--off-white)">
+      <div class="section-inner">
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;margin-bottom:3rem" class="reveal">
+          <div>
+            <div class="section-label">Latest Additions</div>
+            <h2 class="section-title" style="margin-bottom:0">New Arrivals</h2>
+          </div>
+          <a class="btn-outline-gold" onclick="navigate('new-arrivals')">View All →</a>
+        </div>
+        <div class="products-grid" id="homeNewGrid"></div>
+      </div>
+    </section>
+
+    <!-- Heritage Strip -->
+    <section class="section" style="background:linear-gradient(135deg,#1A1208,#2C1F0A)">
+      <div class="section-inner">
+        <div class="heritage-grid">
+          <div class="reveal-left">
+            <div class="section-label" style="color:var(--gold-light)">Est. 1990</div>
+            <h2 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);font-weight:600;color:#fff;margin-bottom:1.5rem">35 Years of<br><em style="color:var(--gold-light)">Trusted Craftsmanship</em></h2>
+            <p style="color:rgba(255,255,255,0.65);line-height:1.8;margin-bottom:1.5rem">Founded in the heart of Mysuru, Karnataka, Chamundeshwari Gold Silver & Diamond has been a family institution — carrying forward the legacy of fine gold, silver and diamond craftsmanship across generations.</p>
+            <p style="color:rgba(255,255,255,0.65);line-height:1.8;margin-bottom:2.5rem">Every piece we create honours the rich jewellery traditions of Karnataka while embracing contemporary design to serve the modern connoisseur.</p>
+            <a class="btn-gold" onclick="navigate('heritage')">Our Heritage Story →</a>
+          </div>
+          <div class="reveal-right">
+            <div class="heritage-img" style="background:linear-gradient(135deg,#2C1F0A,#8B6914)">
+              <img src="assets/photo.jpeg" alt="Heritage" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+              <div style="display:none;flex-direction:column;align-items:center;gap:1rem;padding:2rem;text-align:center">
+                <div style="font-size:6rem;opacity:0.4">🏛️</div>
+                <div style="font-family:var(--serif);color:var(--gold-light);font-size:1.4rem">Mysuru, Karnataka</div>
+                <div style="font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.35)">Since 1990</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">What Our Customers Say</div>
+          <h2 class="section-title">Cherished by Families</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="section" style="background:var(--gold-pale)">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Our Promise</div>
+          <h2 class="section-title">Why Choose Chamundeshwari</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="why-grid" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- Instagram Showcase -->
+    <section style="padding:4rem 0 0">
+      <div style="text-align:center;padding:0 2.5rem;margin-bottom:2rem" class="reveal">
+        <div class="section-label">Follow Our Story</div>
+        <h2 class="section-title">@chamundeshwarigold</h2>
+      </div>
+      <div class="instagram-grid" id="instaGrid"></div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section style="background:var(--charcoal);padding:6rem 2.5rem;text-align:center">
+      <div style="max-width:1300px;margin:0 auto" class="reveal">
+        <div class="section-label" style="color:var(--gold)">Ready to Find Your Perfect Piece?</div>
+        <h2 style="font-family:var(--serif);font-size:clamp(2rem,4vw,3.2rem);font-weight:600;color:#fff;margin-bottom:1rem">Visit Us in Mysuru Today</h2>
+        <p style="color:rgba(255,255,255,0.6);max-width:550px;margin:0 auto 2.5rem;line-height:1.7">Experience the warmth of our family jewellery house. Walk in and let us help you find the piece that will be treasured forever.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+          <a class="btn-gold" onclick="navigate('contact')">Get Directions</a>
+          <a href="https://wa.me/918050503916" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:0.9rem 2.2rem;font-size:0.78rem;font-weight:500;letter-spacing:0.15em;text-transform:uppercase;transition:all 0.4s ease">WhatsApp Us →</a>
+        </div>
+      </div>
+    </section>
+  </div><!-- /page-home -->
+
+  <!-- ════ ABOUT ════ -->
+  <div id="page-about" style="display:none">
+    <div class="page-hero">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>About Us</div>
+        <h1>Our Story</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="heritage-grid reveal">
+          <div>
+            <div class="section-label">Who We Are</div>
+            <h2 class="section-title">A Legacy Woven in Gold, Silver &amp; Diamond</h2>
+            <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+            <p style="color:var(--warm-gray);line-height:1.8;margin-bottom:1.5rem">Chamundeshwari Gold Silver & Diamond was born in 1990 from a single conviction — that every family deserves jewellery of genuine quality and enduring beauty. Located in the historic city of Mysuru, Karnataka, we have served thousands of families across three generations.</p>
+            <p style="color:var(--warm-gray);line-height:1.8;margin-bottom:1.5rem">Our master craftsmen combine age-old Karnataka goldsmithing traditions with contemporary design sensibility. Every creation reflects our obsessive commitment to craftsmanship.</p>
+            <p style="color:var(--warm-gray);line-height:1.8">We stock exclusively BIS hallmarked gold, 925 certified sterling silver, and premium certified diamonds — because our customers' trust is the foundation of everything we do.</p>
+            <div style="margin-top:2rem;display:flex;gap:1.5rem;flex-wrap:wrap">
+              <div><strong style="color:var(--gold);font-family:var(--serif);font-size:1.2rem;">SURARAM GEHLOT</strong><br><span style="color:var(--warm-gray);font-size:0.85rem;">Founder</span></div>
+              <div><strong style="color:var(--gold);font-family:var(--serif);font-size:1.2rem;">DHARMICHAND GEHLOT</strong><br><span style="color:var(--warm-gray);font-size:0.85rem;">Co-Founder</span></div>
+            </div>
+          </div>
+          <div class="heritage-img" style="background:linear-gradient(135deg,var(--gold-pale),#EDE0C4);flex-direction:column;gap:0.5rem;">
+            <img src="assets/photo.jpeg" alt="Founders" onerror="this.style.display='none'" style="width:100%;height:50%;object-fit:cover;border-radius:8px 8px 0 0;"/>
+            <img src="assets/photo1.jpeg" alt="Founders" onerror="this.style.display='none'" style="width:100%;height:50%;object-fit:cover;border-radius:0 0 8px 8px;"/>
+            <div style="display:none;text-align:center;padding:2rem">
+              <div style="font-size:5rem">🏛️</div>
+              <div style="font-family:var(--serif);font-size:1.5rem;font-weight:600;color:var(--gold-dark);margin-top:1rem">Est. 1990</div>
+              <div style="font-size:0.8rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--warm-gray);margin-top:0.5rem">Mysuru, Karnataka</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--gold-pale)">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Our Purpose</div>
+          <h2 class="section-title">Mission &amp; Vision</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="mission-grid reveal">
+          <div class="mission-card"><div class="mission-num">01</div><h3>Our Mission</h3><p>To provide every customer with jewellery of absolute purity, exquisite craftsmanship, and honest pricing — creating heirlooms that pass from generation to generation.</p></div>
+          <div class="mission-card"><div class="mission-num">02</div><h3>Our Vision</h3><p>To be Karnataka's most trusted jewellery destination — where tradition meets innovation, and every customer walks away with a piece of art that holds meaning.</p></div>
+          <div class="mission-card"><div class="mission-num">03</div><h3>Our Values</h3><p>Authenticity, transparency, and craftsmanship excellence form the core of everything we do. Jewellery should be an investment in beauty, memory, and quality that endures.</p></div>
+          <div class="mission-card"><div class="mission-num">04</div><h3>Our Commitment</h3><p>Every material is vetted, every piece inspected, and every customer educated. We stand behind every item we sell with complete after-sales support.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Why Us</div>
+          <h2 class="section-title">Why Choose Chamundeshwari</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="why-grid" id="aboutWhyGrid"></div>
+      </div>
+    </section>
+  </div><!-- /page-about -->
+
+  <!-- ════ COLLECTIONS ════ -->
+  <div id="page-collections" style="display:none">
+    <div class="page-hero">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>Collections</div>
+        <h1>All Collections</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div style="display:flex;gap:1rem;margin-bottom:2rem;flex-wrap:wrap;align-items:center">
+          <input type="text" id="collSearch" placeholder="🔍 Search jewellery…"
+            style="border:1px solid var(--border-gold);background:var(--off-white);padding:0.65rem 1rem;font-size:0.9rem;font-family:var(--sans);outline:none;border-radius:6px;flex:1;max-width:320px;transition:border-color var(--transition)"
+            oninput="renderColl()" onfocus="this.style.borderColor='var(--gold)'" onblur="this.style.borderColor='var(--border-gold)'"/>
+          <div class="filter-bar" style="margin-bottom:0" id="collFilter"></div>
+        </div>
+        <div class="section-label" style="margin-bottom:1.5rem">Gold Jewellery</div>
+        <div class="products-grid" id="collGoldGrid"></div>
+        <div style="margin-top:3rem"></div>
+        <div class="section-label" style="margin-bottom:1.5rem">Silver Jewellery</div>
+        <div class="products-grid" id="collSilverGrid"></div>
+        <div style="margin-top:3rem"></div>
+        <div class="section-label" style="margin-bottom:1.5rem">Diamond Jewellery</div>
+        <div class="products-grid" id="collDiamondGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ════ GOLD ════ -->
+  <div id="page-gold" style="display:none">
+    <div class="page-hero" style="background:linear-gradient(135deg,#1A1208,#8B6914)">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>Gold Jewellery</div>
+        <h1>Gold Jewellery</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">BIS Hallmarked · 18K · 22K · 24K</div>
+          <h2 class="section-title">Premium Gold Collection</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="filter-bar" id="goldFilter"></div>
+        <div class="products-grid" id="goldGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ════ SILVER ════ -->
+  <div id="page-silver" style="display:none">
+    <div class="page-hero" style="background:linear-gradient(135deg,#1A1A1F,#5A5B5F)">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>Silver Jewellery</div>
+        <h1>Silver Jewellery</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Pure 925 Sterling Silver</div>
+          <h2 class="section-title">Silver Collection</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="filter-bar" id="silverFilter"></div>
+        <div class="products-grid" id="silverGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ════ DIAMOND ════ -->
+  <div id="page-diamond" style="display:none">
+    <div class="page-hero" style="background:linear-gradient(135deg,#1A0A1A,#4A1A3A)">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>Diamond Jewellery</div>
+        <h1>Diamond Jewellery</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Certified Diamonds</div>
+          <h2 class="section-title">Diamond Collection</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">Exquisite diamond jewellery crafted to perfection — from engagement rings to elegant pendants.</p>
+        </div>
+        <div class="products-grid" id="diamondGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ════ NEW ARRIVALS ════ -->
+  <div id="page-new-arrivals" style="display:none">
+    <div class="page-hero" style="background:linear-gradient(135deg,#1A0A0F,#4A1428)">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>New Arrivals</div>
+        <h1>New Arrivals</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Just Arrived</div>
+          <h2 class="section-title">Latest Designs</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">Fresh designs and trending styles — be the first to wear what's new.</p>
+        </div>
+        <div class="products-grid" id="newGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ════ HERITAGE ════ -->
+  <div id="page-heritage" style="display:none">
+    <div class="page-hero">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>Heritage</div>
+        <h1>Our Heritage</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">Our Story Through the Years</div>
+          <h2 class="section-title">A Journey of Craftsmanship</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+          <p class="section-sub">From a small family workshop to Mysuru's premier jewellery destination — a story of passion, perseverance, and purpose.</p>
+        </div>
+        <div class="heritage-grid reveal" style="margin-top:3rem">
+          <div>
+            <div class="timeline">
+              <div class="timeline-item"><div class="timeline-year">1990</div><div class="timeline-body"><h4>The Beginning</h4><p>Founded by SURARAM GEHLOT and DHARMICHAND GEHLOT at Hebbal, Mysuru — starting with a modest workshop and deep reverence for traditional goldsmithing.</p></div></div>
+              <div class="timeline-item"><div class="timeline-year">1998</div><div class="timeline-body"><h4>Expansion to Silver</h4><p>Introduced the silver jewellery line — idols, anklets, and gift items — responding to the community's growing demand for premium silver.</p></div></div>
+              <div class="timeline-item"><div class="timeline-year">2005</div><div class="timeline-body"><h4>BIS Hallmarking</h4><p>Among the first in Mysuru to obtain BIS hallmarking certification — setting our quality standards apart from the rest.</p></div></div>
+              <div class="timeline-item"><div class="timeline-year">2012</div><div class="timeline-body"><h4>Diamond &amp; New Showroom</h4><p>Launched our diamond collection and moved to the current location near Hebbal Surya Bakery Circle — a spacious showroom offering a curated experience across gold, silver and diamond.</p></div></div>
+              <div class="timeline-item"><div class="timeline-year">2024</div><div class="timeline-body"><h4>Digital Presence</h4><p>Launched our digital catalogue and WhatsApp consultation service — bringing Mysuru's finest jewellery across Karnataka.</p></div></div>
+            </div>
+          </div>
+          <div>
+            <div class="heritage-img" style="margin-bottom:2rem;background:linear-gradient(135deg,var(--gold-pale),#EDE0C4);flex-direction:column;gap:0.5rem;">
+              <img src="assets/photo.jpeg" alt="Heritage" onerror="this.style.display='none'" style="width:100%;height:50%;object-fit:cover;border-radius:8px 8px 0 0;"/>
+              <img src="assets/photo1.jpeg" alt="Heritage" onerror="this.style.display='none'" style="width:100%;height:50%;object-fit:cover;border-radius:0 0 8px 8px;"/>
+              <div style="display:none;text-align:center;padding:2rem"><div style="font-size:5rem">🕌</div><div style="font-family:var(--serif);color:var(--gold-dark);font-size:1.2rem;margin-top:1rem">Mysuru, Karnataka</div></div>
+            </div>
+            <div style="background:var(--gold-pale);padding:2.5rem;border:1px solid var(--border-gold);border-radius:12px">
+              <div class="section-label">Our Philosophy</div>
+              <p style="font-family:var(--serif);font-size:1.1rem;font-style:italic;color:var(--charcoal);line-height:1.7;margin-bottom:1rem">"Jewellery is not merely ornament — it is a memory you can touch. Every piece we make is a promise of purity, a celebration of artistry, and a gift of love."</p>
+              <p style="font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--warm-gray)">— Founding Philosophy, Chamundeshwari Gold Silver & Diamond</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--gold-pale)">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <div class="section-label">The Art of Making</div>
+          <h2 class="section-title">Our Craftsmanship Process</h2>
+          <div class="gold-divider"><div class="gold-divider-diamond"></div></div>
+        </div>
+        <div class="why-grid reveal">
+          <div class="why-card"><div class="why-icon">⛏️</div><div class="why-title">1. Material Selection</div><p class="why-desc">We source only the finest metals — certified gold, 925 sterling silver, and premium diamonds — from verified, trusted suppliers.</p></div>
+          <div class="why-card"><div class="why-icon">✏️</div><div class="why-title">2. Design &amp; Blueprint</div><p class="why-desc">Each design carefully drafted — balancing traditional motifs with contemporary sensibilities unique to Karnataka's heritage.</p></div>
+          <div class="why-card"><div class="why-icon">🔧</div><div class="why-title">3. Master Crafting</div><p class="why-desc">Our skilled artisans shape, solder, and form each piece by hand — with decades of expertise guiding every decision.</p></div>
+          <div class="why-card"><div class="why-icon">🔍</div><div class="why-title">4. Quality Assurance</div><p class="why-desc">Every finished piece undergoes rigorous quality inspection and hallmarking before it reaches your hands.</p></div>
+        </div>
+      </div>
+    </section>
+  </div><!-- /page-heritage -->
+
+  <!-- ════ CONTACT ════ -->
+  <div id="page-contact" style="display:none">
+    <div class="page-hero">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb"><a onclick="navigate('home')">Home</a><span class="breadcrumb-sep">/</span>Contact Us</div>
+        <h1>Visit Our Store</h1>
+      </div>
+    </div>
+    <section class="section">
+      <div class="section-inner">
+        <div class="contact-grid reveal">
+          <div>
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title" style="margin-bottom:0.5rem">We'd Love to Hear From You</h2>
+            <p style="color:var(--warm-gray);margin-bottom:2.5rem;line-height:1.7">Have a question about our collections, custom orders, or pricing? Reach out — we'll respond promptly.</p>
+            <div class="contact-form-group"><label class="contact-label">Full Name</label><input class="contact-input" type="text" placeholder="Your name"/></div>
+            <div class="contact-form-group"><label class="contact-label">Phone Number</label><input class="contact-input" type="tel" placeholder="+91 XXXXX XXXXX"/></div>
+            <div class="contact-form-group"><label class="contact-label">Email Address</label><input class="contact-input" type="email" placeholder="your@email.com"/></div>
+            <div class="contact-form-group"><label class="contact-label">Message</label><textarea class="contact-input" placeholder="Tell us about your requirement…"></textarea></div>
+            <button class="btn-gold" onclick="alert('Thank you! We will contact you soon. 🙏')">Send Message</button>
+            <div style="margin-top:2rem;display:flex;gap:1rem;flex-wrap:wrap">
+              <a href="https://wa.me/918050503916" target="_blank" style="display:inline-flex;align-items:center;gap:0.5rem;background:#25D366;color:#fff;padding:0.65rem 1.4rem;font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;border-radius:4px">📱 WhatsApp Chat</a>
+              <a href="tel:+918050503916" style="display:inline-flex;align-items:center;gap:0.5rem;border:1px solid var(--border-gold-strong);color:var(--gold);padding:0.65rem 1.4rem;font-size:0.78rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;border-radius:4px">📞 Call Us</a>
+            </div>
+          </div>
+          <div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📍</div>
+              <div><div class="contact-info-title">Store Address</div><div class="contact-info-val">HEBBAL SURYA BAKERY CIRCLE,<br>Kumbara Koppal Main Rd,<br>Mysuru, Karnataka – 570016, India</div></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📞</div>
+              <div><div class="contact-info-title">Phone</div><div class="contact-info-val"><a href="tel:+918050503916" style="color:var(--gold)">+91 80505 03916</a><br><a href="tel:+919448179181" style="color:var(--gold)">+91 94481 79181</a></div></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📱</div>
+              <div><div class="contact-info-title">WhatsApp</div><div class="contact-info-val"><a href="https://wa.me/918050503916" target="_blank" style="color:var(--gold)">+91 80505 03916</a></div></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">✉️</div>
+              <div><div class="contact-info-title">Email</div><div class="contact-info-val"><a href="mailto:Chamundeshwarigoldandsilver@gmail.com" style="color:var(--gold)">Chamundeshwarigoldandsilver@gmail.com</a></div></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">📋</div>
+              <div><div class="contact-info-title">GST</div><div class="contact-info-val">29AASFC0358H1Z5</div></div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon">🕐</div>
+              <div><div class="contact-info-title">Store Hours</div><div class="contact-info-val">Monday – Saturday: 9:30 AM – 9:00 PM<br>Sunday: 9:30 AM – 9:00 PM</div></div>
+            </div>
+            <div class="map-wrap">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3899.5804474847654!2d76.09772867500762!3d13.00617558718937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bba73b3a79fffff%3A0x72c3a30ab42da21f!2sHebbal%20Surya%20Bakery%20Circle%2C%20Kumbara%20Koppal%20Main%20Rd%2C%20Mysuru%2C%20Karnataka%20570016!5e0!3m2!1sen!2sin!4v1700000000000"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div><!-- /page-contact -->
+
+  <!-- ════ POLICY (dynamic) ════ -->
+  <div id="page-policy" style="display:none"></div>
+
+</div><!-- /pages -->
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo-wrap" onclick="navigate('home')">
+          <img src="assets/logo.png" alt="Chamundeshwari Gold Silver & Diamond" class="footer-logo-img"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="footer-logo-text" style="display:none">
+            <span class="footer-logo-name">Chamundeshwari</span>
+            <span class="footer-logo-tag">Gold · Silver · Diamond</span>
+          </div>
+          <div class="footer-logo-text">
+            <span class="footer-logo-name">Chamundeshwari</span>
+            <span class="footer-logo-tag">Gold · Silver · Diamond · Est. 1990</span>
+          </div>
+        </div>
+        <p>Mysuru's most trusted family jewellery house — crafting memories in gold, silver and diamond for over 35 years. BIS hallmarked gold, pure 925 sterling silver, certified diamonds.</p>
+ 
+      <div class="social-links">
+  <a class="social-link" href="https://www.instagram.com/chamundeshwarijewels?igsh=MzM4eHU1YXJoeXdy" target="_blank" aria-label="Instagram">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+  </a>
+  <a class="social-link" href="https://www.facebook.com/people/Chamundeshwari-jewels/100064289641061/?rdid=S2sRSi0jkoiMJZ7o&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F19xRWtzBKd%2F" target="_blank" aria-label="Facebook">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+  </a>
+  <a class="social-link" href="https://wa.me/918050503916" target="_blank" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+  <a class="social-link" href="https://www.youtube.com/@chamundeshwarijewels" target="_blank" aria-label="YouTube">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+  </a>
+</div>
+
+      </div>
+      <!-- Collections -->
+      <div>
+        <div class="footer-heading">Collections</div>
+        <div class="footer-links">
+          <a onclick="navigate('gold')">Gold Jewellery</a>
+          <a onclick="navigate('silver')">Silver Jewellery</a>
+          <a onclick="navigate('diamond')">Diamond Jewellery</a>
+          <a onclick="navigate('gold')">Bridal Sets</a>
+          <a onclick="navigate('new-arrivals')">New Arrivals</a>
+          <a onclick="navigate('silver')">Silver Idols</a>
+        </div>
+      </div>
+      <!-- Company -->
+      <div>
+        <div class="footer-heading">Company</div>
+        <div class="footer-links">
+          <a onclick="navigate('about')">About Us</a>
+          <a onclick="navigate('heritage')">Our Heritage</a>
+          <a onclick="navigate('collections')">Collections</a>
+          <a onclick="navigate('contact')">Contact Us</a>
+          <a href="https://wa.me/918050503916" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+      <!-- Policies -->
+      <div>
+        <div class="footer-heading">Policies</div>
+        <div class="footer-links">
+          <a onclick="navigatePolicy('terms')">Terms &amp; Conditions</a>
+          <a onclick="navigatePolicy('privacy')">Privacy Policy</a>
+          <a onclick="navigatePolicy('disclaimer')">Disclaimer</a>
+          <a onclick="navigatePolicy('refund')">Refund Policy</a>
+          <a onclick="navigatePolicy('shipping')">Shipping &amp; Delivery</a>
+          <a onclick="navigatePolicy('cancellation')">Cancellation &amp; Return</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Chamundeshwari Gold Silver & Diamond. All rights reserved. | <a href="https://chamundeshwarigold.com" style="color:var(--gold-light)">chamundeshwarigold.com</a></p>
+      <p style="font-size:0.75rem;color:rgba(255,255,255,0.3)">Crafted with ❤️ in Mysuru, Karnataka</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a id="whatsapp-btn" href="https://wa.me/918050503916?text=Hi%2C%20I'm%20interested%20in%20your%20jewellery%20collection." target="_blank" aria-label="Chat on WhatsApp" title="WhatsApp Us">💬</a>
+
+<!-- Back to Top -->
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<!-- Product Modal -->
+<div id="product-modal" onclick="handleModalBg(event)">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+    <div id="modal-content" class="modal-body"></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════════════════ -->
+<script>
+'use strict';
+
+/* ─── DATA ─── */
+const goldProducts = [
+  {id:'g1', name:'Classic Temple Necklace', cat:'Necklace', img:'assets/gold1.jpeg',   weight:'32.5g', karat:'22K', badge:'Bestseller', isNew:false, isBridal:true,  emoji:'📿'},
+  {id:'g2', name:'Rope Twist Chain',        cat:'Chain',    img:'assets/gold2.jpeg',   weight:'8.2g',  karat:'22K', badge:'New',        isNew:true,  isBridal:false, emoji:'⛓️'},
+  {id:'g3', name:'Floral Stud Earrings',    cat:'Earrings', img:'assets/gold3.jpeg',   weight:'3.4g',  karat:'22K', badge:'New',        isNew:true,  isBridal:false, emoji:'🌸'},
+  {id:'g4', name:'Broad Kangan Bangle',     cat:'Bangles',  img:'assets/gold4.jpeg',   weight:'18.6g', karat:'22K', badge:'',           isNew:false, isBridal:true,  emoji:'💛'},
+  {id:'g5', name:'Solitaire Ring',          cat:'Rings',    img:'assets/gold5.jpeg',   weight:'4.1g',  karat:'18K', badge:'New',        isNew:true,  isBridal:false, emoji:'💍'},
+  {id:'g6', name:'Bridal Haar Set',         cat:'Bridal',   img:'assets/gold6.jpeg',   weight:'85g',   karat:'22K', badge:'Limited',    isNew:false, isBridal:true,  emoji:'👑'},
+  {id:'g7', name:'Kolhapuri Necklace',      cat:'Necklace', img:'assets/gold7.jpeg',   weight:'28.3g', karat:'22K', badge:'',           isNew:false, isBridal:false, emoji:'📿'},
+  {id:'g8', name:'Curb Link Chain',         cat:'Chain',    img:'assets/gold8.jpeg',   weight:'12.5g', karat:'22K', badge:'Bestseller', isNew:false, isBridal:false, emoji:'⛓️'},
+  {id:'g9', name:'Jhumka Drop Earrings',    cat:'Earrings', img:'assets/gold9.jpeg',   weight:'6.8g',  karat:'22K', badge:'',           isNew:false, isBridal:true,  emoji:'🌺'},
+  {id:'g10',name:'Princess Cut Ring',       cat:'Rings',    img:'assets/gold10.jpeg',  weight:'5.2g',  karat:'18K', badge:'New',        isNew:true,  isBridal:false, emoji:'💍'},
+  {id:'g11',name:'Temple Bangle Set',       cat:'Bangles',  img:'assets/gold11.jpeg',  weight:'24g',   karat:'22K', badge:'',           isNew:false, isBridal:true,  emoji:'💛'},
+  {id:'g12',name:'Singapore Chain',         cat:'Chain',    img:'assets/gold12.jpeg',  weight:'9.8g',  karat:'22K', badge:'Bestseller', isNew:false, isBridal:false, emoji:'⛓️'},
+];
+
+const silverProducts = [
+  {id:'s1', name:'Payal Anklet Set',        cat:'Anklets',   img:'assets/silver1.jpeg',  weight:'35g',  purity:'925', badge:'Bestseller', isNew:false, emoji:''},
+  {id:'s2', name:'Ganesh Silver Idol',      cat:'Idols',     img:'assets/silver2.jpeg',  weight:'120g', purity:'925', badge:'',           isNew:true,  emoji:''},
+  {id:'s3', name:'Twisted Band Ring',       cat:'Rings',     img:'assets/silver3.jpeg',  weight:'5.2g', purity:'925', badge:'New',        isNew:true,  emoji:''},
+  {id:'s4', name:'Box Chain Necklace',      cat:'Chains',    img:'assets/silver4.jpeg',  weight:'15.3g',purity:'925', badge:'',           isNew:false, emoji:''},
+  {id:'s5', name:'Kada Bracelet',           cat:'Bracelets', img:'assets/silver5.jpeg',  weight:'28g',  purity:'925', badge:'New',        isNew:true,  emoji:''},
+  {id:'s6', name:'Lakshmi Silver Coin Set', cat:'Gifts',     img:'assets/silver6.jpeg',  weight:'50g',  purity:'999', badge:'',           isNew:false, emoji:''},
+  {id:'s7', name:'Floral Drop Earrings',    cat:'Earrings',  img:'assets/silver7.jpeg',  weight:'6.8g', purity:'925', badge:'',           isNew:false, emoji:''},
+  {id:'s8', name:'Shiva Linga Idol',        cat:'Idols',     img:'assets/silver8.jpeg',  weight:'200g', purity:'925', badge:'',           isNew:false, emoji:''},
+  {id:'s9', name:'Ghungroo Anklet',         cat:'Anklets',   img:'assets/silver9.jpeg',  weight:'30g',  purity:'925', badge:'New',        isNew:true,  emoji:''},
+  {id:'s10',name:'Slim Bangle Set',         cat:'Bracelets', img:'assets/silver10.jpeg', weight:'22g',  purity:'925', badge:'',           isNew:false, emoji:''},
+  {id:'s11',name:'Saraswati Idol',          cat:'Idols',     img:'assets/silver11.jpeg', weight:'150g', purity:'925', badge:'',           isNew:false, emoji:''},
+  {id:'s12',name:'Silver Gift Box Set',     cat:'Gifts',     img:'assets/silver12.jpeg', weight:'80g',  purity:'925', badge:'New',        isNew:true,  emoji:''},
+];
+
+const diamondProducts = [
+  {id:'d1', name:'Solitaire Engagement Ring', cat:'Rings',     img:'assets/diamond1.jpeg', weight:'3.2g',  carat:'0.5ct', badge:'Bestseller', isNew:false, emoji:''},
+  {id:'d2', name:'Diamond Pendant',           cat:'Pendants',  img:'assets/diamond2.jpeg', weight:'2.8g',  carat:'0.3ct', badge:'New',        isNew:true,  emoji:''},
+  {id:'d3', name:'Stud Earrings',             cat:'Earrings',  img:'assets/diamond3.jpeg', weight:'1.8g',  carat:'0.2ct', badge:'',           isNew:false, emoji:''},
+  {id:'d4', name:'Bracelet with Diamonds',    cat:'Bracelets', img:'assets/diamond4.jpeg', weight:'5.5g',  carat:'1.0ct', badge:'Limited',    isNew:false, emoji:''},
+  {id:'d5', name:'Cocktail Ring',             cat:'Rings',     img:'assets/diamond5.jpeg', weight:'4.0g',  carat:'0.8ct', badge:'New',        isNew:true,  emoji:''},
+  {id:'d6', name:'Diamond Necklace',          cat:'Necklaces', img:'assets/diamond6.jpeg', weight:'8.2g',  carat:'1.5ct', badge:'Bestseller', isNew:false, emoji:''},
+];
+
+/* ─── ROUTE MAP ─── */
+const ROUTE_MAP = {
+  '':                  'home',
+  'home':              'home',
+  'about':             'about',
+  'about-us':          'about',
+  'collections':       'collections',
+  'gold':              'gold',
+  'gold-jewellery':    'gold',
+  'silver':            'silver',
+  'silver-jewellery':  'silver',
+  'diamond':           'diamond',
+  'diamond-jewellery': 'diamond',
+  'new-arrivals':      'new-arrivals',
+  'heritage':          'heritage',
+  'contact':           'contact',
+  'contact-us':        'contact',
+};
+const PAGE_SLUG = {
+  'home':'', 'about':'about-us', 'collections':'collections',
+  'gold':'gold-jewellery', 'silver':'silver-jewellery',
+  'diamond':'diamond-jewellery',
+  'new-arrivals':'new-arrivals', 'heritage':'heritage', 'contact':'contact-us',
+};
+const POLICY_SLUG = {
+  'terms':'terms', 'privacy':'privacy-policy',
+  'disclaimer':'disclaimer', 'refund':'refund-policy',
+  'shipping':'shipping-delivery', 'cancellation':'cancellation-return',
+};
+
+/* ─── PRODUCT CARD ─── */
+function productCard(p, type) {
+  const isGold = type === 'gold';
+  const isDiamond = type === 'diamond';
+  let detailText = '';
+  if (isGold) detailText = `${p.karat} · ${p.weight}`;
+  else if (isDiamond) detailText = `${p.carat} · ${p.weight}`;
+  else detailText = `${p.purity} Silver · ${p.weight}`;
+  const bgGrad = isGold
+    ? 'background:linear-gradient(135deg,#F5EDD6,#EDE0C4)'
+    : isDiamond
+    ? 'background:linear-gradient(135deg,#E8E0F0,#D5C8E0)'
+    : 'background:linear-gradient(135deg,#F0F0F2,#E0E0E5)';
+  return `
+<div class="product-card" onclick="openModal('${p.id}','${type}')">
+  <div class="product-img-wrap">
+    <div class="product-img-fallback" style="${bgGrad}">${p.emoji || ''}</div>
+    <img class="product-img" src="${p.img}" alt="${p.name}"
+         onerror="this.style.display='none'" loading="lazy"/>
+    ${p.badge ? `<div class="product-badge">${p.badge}</div>` : ''}
+    <div class="product-actions">
+      <button class="product-action-btn">View Details</button>
+    </div>
+  </div>
+  <div class="product-name">${p.name}</div>
+  <div class="product-meta">${p.cat}</div>
+  <div class="product-weight">${detailText}</div>
+</div>`;
+}
+
+/* ─── RENDER FUNCTIONS ─── */
+function renderHome() {
+  document.getElementById('homeGoldGrid').innerHTML =
+    goldProducts.slice(0,4).map(p => productCard(p,'gold')).join('');
+  document.getElementById('homeSilverGrid').innerHTML =
+    silverProducts.slice(0,4).map(p => productCard(p,'silver')).join('');
+  document.getElementById('homeDiamondGrid').innerHTML =
+    diamondProducts.slice(0,4).map(p => productCard(p,'diamond')).join('');
+  const newItems = [...goldProducts.filter(p=>p.isNew), ...silverProducts.filter(p=>p.isNew), ...diamondProducts.filter(p=>p.isNew)];
+  document.getElementById('homeNewGrid').innerHTML =
+    newItems.slice(0,4).map(p => {
+      const type = goldProducts.find(x=>x.id===p.id)?'gold':silverProducts.find(x=>x.id===p.id)?'silver':'diamond';
+      return productCard(p, type);
+    }).join('');
+
+  document.getElementById('homeCategories').innerHTML = [
+    {title:'Gold Jewellery',   label:'Premium Collection', img:'assets/gold1.jpeg',   page:'gold',         emoji:'🥇'},
+    {title:'Silver Jewellery', label:'Pure 925 Sterling',  img:'assets/silver1.jpeg', page:'silver',       emoji:'⚪'},
+    {title:'Diamond Jewellery',label:'Certified Diamonds', img:'assets/diamond1.jpeg',page:'diamond',     emoji:'💎'},
+  ].map(c => `
+    <div class="cat-card" onclick="navigate('${c.page}')">
+      <div class="cat-card-bg" style="background:url('${c.img}') center/cover no-repeat">
+        <div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:5rem;opacity:0.15">${c.emoji}</div>
+      </div>
+      <div class="cat-card-overlay"></div>
+      <div class="cat-card-content">
+        <div class="cat-card-label">${c.label}</div>
+        <div class="cat-card-title">${c.title}</div>
+        <div class="cat-card-link">Explore Collection</div>
+      </div>
+    </div>`).join('');
+
+  const tickerItems = ['✨ BIS Hallmarked Gold','💎 Certified Diamonds','🪙 925 Sterling Silver','👑 Bridal Collections','🔄 Exchange &amp; Buyback Available','🎨 Custom Designs on Order','🚚 Free Home Delivery in Mysuru','✅ Certified Quality Assurance'];
+  document.getElementById('tickerInner').innerHTML =
+    [...tickerItems,...tickerItems].map(t => `<span class="ticker-item">${t} <span class="ticker-diamond">◆</span></span>`).join('');
+
+  document.getElementById('testimonialsGrid').innerHTML = [
+    {name:'Priya Shankar',  loc:'Mysuru',    stars:5, text:'We bought our entire bridal gold set from Chamundeshwari. The quality is exceptional and the designs are breathtaking. Staff was incredibly patient and helpful.'},
+    {name:'Ramesh Kumar',   loc:'Bangalore', stars:5, text:'The silver idols I purchased for my parents\' puja room are absolutely magnificent. The craftsmanship is unparalleled. Truly a treasure for devotees.'},
+    {name:'Kavitha Gowda',  loc:'Mandya',    stars:5, text:'Been buying jewellery here for over 15 years. Their gold chains are of the finest quality with proper BIS hallmarking. Complete trust and transparency.'},
+  ].map(t => `
+    <div class="testimonial-card reveal">
+      <div class="stars">${'★'.repeat(t.stars)}</div>
+      <p class="testimonial-text">${t.text}</p>
+      <div class="testimonial-author">— ${t.name}, ${t.loc}</div>
+    </div>`).join('');
+
+  renderWhyGrid('whyGrid');
+
+  const instaImgs = [
+    {src:'assets/gold1.jpeg', emoji:''},{src:'assets/silver1.jpeg',emoji:''},
+    {src:'assets/diamond1.jpeg',emoji:''},{src:'assets/silver2.jpeg',emoji:''},
+    {src:'assets/gold6.jpeg', emoji:''},{src:'assets/silver5.jpeg',emoji:''},
+  ];
+  document.getElementById('instaGrid').innerHTML = instaImgs.map(i => `
+    <div class="insta-cell">
+      <div class="insta-cell-emoji">${i.emoji}</div>
+      <img src="${i.src}" alt="Chamundeshwari Gold Silver & Diamond"
+           onerror="this.style.display='none'" loading="lazy"/>
+    </div>`).join('');
+}
+
+function renderWhyGrid(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.innerHTML = [
+    {icon:'🏅', title:'BIS Hallmarked',      desc:'Every gold item carries BIS hallmark certification ensuring genuine purity and authenticity.'},
+    {icon:'💎', title:'Certified Diamonds',   desc:'All our diamonds are certified and ethically sourced with complete transparency.'},
+    {icon:'🤝', title:'Exchange &amp; Buyback', desc:'Transparent exchange and buyback at fair market rates. Upgrade anytime with complete peace of mind.'},
+    {icon:'🎨', title:'Custom Designs',       desc:'Bring your dream jewellery to life. Our master craftsmen create bespoke pieces tailored to your vision.'},
+  ].map((w,i) => `
+    <div class="why-card reveal" style="transition-delay:${i*0.1}s">
+      <div class="why-icon">${w.icon}</div>
+      <div class="why-title">${w.title}</div>
+      <p class="why-desc">${w.desc}</p>
+    </div>`).join('');
+}
+
+function renderGold(f = 'all') {
+  const items = f === 'all' ? goldProducts : f === 'bridal'
+    ? goldProducts.filter(p => p.isBridal)
+    : goldProducts.filter(p => p.cat.toLowerCase() === f);
+  document.getElementById('goldGrid').innerHTML = items.length
+    ? items.map(p => productCard(p,'gold')).join('')
+    : '<p style="color:var(--warm-gray);text-align:center;padding:2rem">No items found.</p>';
+}
+
+function renderSilver(f = 'all') {
+  const items = f === 'all' ? silverProducts
+    : silverProducts.filter(p => p.cat.toLowerCase() === f);
+  document.getElementById('silverGrid').innerHTML = items.length
+    ? items.map(p => productCard(p,'silver')).join('')
+    : '<p style="color:var(--warm-gray);text-align:center;padding:2rem">No items found.</p>';
+}
+
+function renderDiamond() {
+  document.getElementById('diamondGrid').innerHTML = diamondProducts.length
+    ? diamondProducts.map(p => productCard(p,'diamond')).join('')
+    : '<p style="color:var(--warm-gray);text-align:center;padding:2rem">No diamond items found.</p>';
+}
+
+let currentCollFilter = 'all';
+function renderColl() {
+  const f = currentCollFilter;
+  const q = (document.getElementById('collSearch') || {}).value || '';
+  const ql = q.toLowerCase();
+  let gg = goldProducts.slice(), sg = silverProducts.slice(), dg = diamondProducts.slice();
+  if (f === 'gold')   { sg = []; dg = []; }
+  if (f === 'silver') { gg = []; dg = []; }
+  if (f === 'diamond'){ gg = []; sg = []; }
+  if (f === 'bridal') { gg = goldProducts.filter(p=>p.isBridal); sg = []; dg = []; }
+  if (f === 'new')    { gg = goldProducts.filter(p=>p.isNew); sg = silverProducts.filter(p=>p.isNew); dg = diamondProducts.filter(p=>p.isNew); }
+  if (q) {
+    gg = gg.filter(p => p.name.toLowerCase().includes(ql) || p.cat.toLowerCase().includes(ql));
+    sg = sg.filter(p => p.name.toLowerCase().includes(ql) || p.cat.toLowerCase().includes(ql));
+    dg = dg.filter(p => p.name.toLowerCase().includes(ql) || p.cat.toLowerCase().includes(ql));
+  }
+  const cg = document.getElementById('collGoldGrid');
+  const cs = document.getElementById('collSilverGrid');
+  const cd = document.getElementById('collDiamondGrid');
+  if (cg) cg.innerHTML = gg.map(p=>productCard(p,'gold')).join('') || '<p style="color:var(--warm-gray);padding:1rem">No gold items found.</p>';
+  if (cs) cs.innerHTML = sg.map(p=>productCard(p,'silver')).join('') || '<p style="color:var(--warm-gray);padding:1rem">No silver items found.</p>';
+  if (cd) cd.innerHTML = dg.map(p=>productCard(p,'diamond')).join('') || '<p style="color:var(--warm-gray);padding:1rem">No diamond items found.</p>';
+}
+
+function renderNew() {
+  const newAll = [...goldProducts.filter(p=>p.isNew), ...silverProducts.filter(p=>p.isNew), ...diamondProducts.filter(p=>p.isNew)];
+  document.getElementById('newGrid').innerHTML = newAll.length
+    ? newAll.map(p => {
+        const type = goldProducts.find(x=>x.id===p.id)?'gold':silverProducts.find(x=>x.id===p.id)?'silver':'diamond';
+        return productCard(p, type);
+      }).join('')
+    : '<p style="color:var(--warm-gray);text-align:center;padding:2rem">No new arrivals at the moment. Check back soon!</p>';
+}
+
+/* ─── FILTER HELPERS ─── */
+function setFilter(group, val, btn) {
+  document.querySelectorAll(`#${group} .filter-btn`).forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  if (group === 'goldFilter')   renderGold(val);
+  if (group === 'silverFilter') renderSilver(val);
+  if (group === 'collFilter')   { currentCollFilter = val; renderColl(); }
+}
+
+function buildGoldFilters() {
+  document.getElementById('goldFilter').innerHTML = [
+    ['all','All'],['necklace','Necklaces'],['chain','Chains'],
+    ['rings','Rings'],['bangles','Bangles'],['earrings','Earrings'],['bridal','Bridal'],
+  ].map(([v,l]) => `<button class="filter-btn${v==='all'?' active':''}" onclick="setFilter('goldFilter','${v}',this)">${l}</button>`).join('');
+}
+function buildSilverFilters() {
+  document.getElementById('silverFilter').innerHTML = [
+    ['all','All'],['anklets','Anklets'],['idols','Idols'],
+    ['rings','Rings'],['chains','Chains'],['bracelets','Bracelets'],['gifts','Gift Items'],
+  ].map(([v,l]) => `<button class="filter-btn${v==='all'?' active':''}" onclick="setFilter('silverFilter','${v}',this)">${l}</button>`).join('');
+}
+function buildCollFilters() {
+  document.getElementById('collFilter').innerHTML = [
+    ['all','All'],['gold','Gold'],['silver','Silver'],['diamond','Diamond'],['bridal','Bridal'],['new','New'],
+  ].map(([v,l]) => `<button class="filter-btn${v==='all'?' active':''}" onclick="setFilter('collFilter','${v}',this)">${l}</button>`).join('');
+}
+
+/* ─── MODAL ─── */
+function openModal(id, type) {
+  let p = null;
+  if (type === 'gold') p = goldProducts.find(x=>x.id===id);
+  else if (type === 'silver') p = silverProducts.find(x=>x.id===id);
+  else if (type === 'diamond') p = diamondProducts.find(x=>x.id===id);
+  if (!p) return;
+  const isGold = type === 'gold';
+  const isDiamond = type === 'diamond';
+  const bgGrad = isGold ? 'linear-gradient(135deg,#F5EDD6,#EDE0C4)' : isDiamond ? 'linear-gradient(135deg,#E8E0F0,#D5C8E0)' : 'linear-gradient(135deg,#F0F0F2,#E0E0E5)';
+  let specLabel = isGold ? 'Karat' : isDiamond ? 'Carat' : 'Purity';
+  let specVal = isGold ? p.karat : isDiamond ? p.carat : p.purity+' Silver';
+  document.getElementById('modal-content').innerHTML = `
+    <div class="modal-grid">
+      <div class="modal-img-wrap" style="background:${bgGrad}">
+        <div class="modal-img-fallback">${p.emoji || ''}</div>
+        <img src="${p.img}" alt="${p.name}" onerror="this.style.display='none'" style="position:relative;z-index:1"/>
+      </div>
+      <div>
+        <div class="modal-tag">${p.cat}</div>
+        <div class="modal-title">${p.name}</div>
+        <div class="modal-spec-grid">
+          <div class="modal-spec">
+            <div class="modal-spec-label">Weight</div>
+            <div class="modal-spec-val">${p.weight}</div>
+          </div>
+          <div class="modal-spec">
+            <div class="modal-spec-label">${specLabel}</div>
+            <div class="modal-spec-val">${specVal}</div>
+          </div>
+        </div>
+        <p class="modal-desc">${isGold
+          ? `This exquisite ${p.name} is handcrafted in ${p.karat} BIS hallmarked gold, weighing ${p.weight}. A timeless piece for ${p.isBridal ? 'bridal and special occasions' : 'everyday elegance'}.`
+          : isDiamond
+          ? `This stunning ${p.name} features certified diamonds totalling ${p.carat}, set in premium gold. A true statement of elegance.`
+          : `This beautiful ${p.name} is crafted in pure ${p.purity} sterling silver, weighing ${p.weight}. Perfect for daily wear or as a meaningful gift.`
+        }</p>
+        <div class="modal-actions">
+          <a href="https://wa.me/918050503916?text=Hi%2C%20I%27m%20interested%20in%20${encodeURIComponent(p.name)}%20(${p.weight}%2C%20${p.karat || p.carat || p.purity})." target="_blank"
+             style="display:inline-block;background:#25D366;color:#fff;padding:0.75rem 1.5rem;font-size:0.75rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;border-radius:4px">
+            📱 Enquire on WhatsApp
+          </a>
+          <a href="tel:+918050503916"
+             style="display:inline-block;border:1px solid var(--border-gold-strong);color:var(--gold);padding:0.75rem 1.5rem;font-size:0.75rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;border-radius:4px">
+            📞 Call Us
+          </a>
+        </div>
+        <p class="modal-note">Price is based on current market rates. Contact us for today's exact pricing and availability.</p>
+      </div>
+    </div>`;
+  document.getElementById('product-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal() {
+  document.getElementById('product-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function handleModalBg(e) {
+  if (e.target === document.getElementById('product-modal')) closeModal();
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+/* ─── POLICY DATA ─── */
+const policyData = {
+  terms: {
+    title:'Terms & Conditions',
+    content:`<h1>Terms &amp; Conditions</h1>
+    <div class="policy-date">Last Updated: January 2025</div>
+    <p><strong>Please read these terms of use carefully before using this website.</strong> If you do not agree to this Terms of Use you may not use this Website. By using this Website, you signify your explicit assent to this Terms of Use as well as the Website's Privacy Policy. These Terms of Use sets out the legally binding terms of services available on the Website and extends to both visitors and registered members.</p>
+    <h2>Description of Services</h2>
+    <p>This Website provides access to pricing, news and other information services related to Chamundeshwari Gold Silver & Diamond. Some services are for registered Members only. We offer services for Members who wish to purchase jewellery for personal consumption, including customized and readymade Jewellery.</p>
+    <h2>User Registration</h2>
+    <p>Users may register on the Website prior to completing any transaction. To register, the User must provide their name, e-mail, contact number, and contact address for verification purposes. Registration is a one-time process.</p>
+    <h2>Order</h2>
+    <p>In the event of a User wishing to make a purchase, the User may be required to register on the website. Orders are considered complete only after payment has been received. To confirm orders, Chamundeshwari Gold Silver & Diamond may call Members who have placed orders through the Website for verification.</p>
+    <h2>Terms of Use</h2>
+    <p>By using this website you represent and warrant that you are 18 years of age or older, that all registration information is truthful and accurate, and that your membership is solely for personal and non-commercial use.</p>
+    <ul>
+      <li>You may not modify, decompile, or reverse engineer any content on the Website.</li>
+      <li>You may not use the Website for commercial purposes without express permission.</li>
+      <li>You will not post, upload, or transmit any software that contains viruses or harmful components.</li>
+      <li>You will not engage in antisocial, disrupting, or destructive acts including spamming or phishing.</li>
+      <li>All information, content and materials on the Website are Chamundeshwari Gold Silver & Diamond's copyrighted property.</li>
+    </ul>
+    <h2>Disclaimer of Warranties</h2>
+    <p>The information, content and materials on this website are provided on an "as is" and "as available" basis. Chamundeshwari Gold Silver & Diamond makes all reasonable efforts to display products accurately, however the company cannot guarantee that your monitor's display of any product colour, texture or detail will be accurate.</p>
+    <h2>Governing Law</h2>
+    <p>These terms of use are governed by the laws of India. Any action, suit, or other legal proceedings arising under or relating to this matter shall be subject to the jurisdiction of the courts at Mysuru, Karnataka.</p>
+    <h2>Copyright Protection</h2>
+    <p>All contents on the website are protected under the Indian Copyright Act, 1957. Unauthorized reproduction and distribution of our copyrighted work via the internet without our express permission constitutes copyright infringement.</p>`
+  },
+  privacy: {
+    title:'Privacy Policy',
+    content:`<h1>Privacy Policy</h1>
+    <div class="policy-date">Last Updated: January 2025</div>
+    <p>Welcome to chamundeshwarigold.com. This section explains the Privacy Policy of our website. Our privacy policy is subject to change without prior intimation and you are required to review it regularly.</p>
+    <p>Chamundeshwari Gold Silver & Diamond would not share any personal information like Name, Mobile No, email id etc of our website users with others. Maintaining the secrecy of user details is our first priority.</p>
+    <h2>Personal Information Collected</h2>
+    <p>By accepting this privacy policy, you authorize Chamundeshwari Gold Silver & Diamond to collect, store and use any information you provide on our Website, including your name, address, contact number, email ID, and other information submitted through our websites or sent via emails.</p>
+    <h3>Cookies</h3>
+    <p>Cookies are small pieces of information saved by your browser onto your computer. They are used to record various aspects of your visit and assist us to provide you with uninterrupted service. Chamundeshwari Gold Silver & Diamond does not use cookies to save Personal Information for outside uses.</p>
+    <h2>Use of Information Collected</h2>
+    <p>Chamundeshwari Gold Silver & Diamond owns all information collected via the Website. This information is used to:</p>
+    <ul>
+      <li>Contact you about Website-related news and services</li>
+      <li>Monitor and improve the Website</li>
+      <li>Calculate the number of visitors and their geographical locations</li>
+      <li>Update you on special offers and provide a better shopping experience</li>
+    </ul>
+    <p>Some of your information may be shared with third parties like courier companies and payment processing companies to enable them to fulfill your order requirements. Chamundeshwari Gold Silver & Diamond does not allow any unauthorized persons to use any information collected from you through this Website.</p>
+    <h2>Third Party Links</h2>
+    <p>This Website may contain links that lead to other websites. Please note that once you leave our Website you will be subjected to the Privacy Policy of the other website and this Privacy Policy will no longer apply.</p>
+    <h2>Your Consent</h2>
+    <p>By using this website, you signify your agreement to the terms of this privacy policy. Chamundeshwari Gold Silver & Diamond reserves the right to change, modify, add or delete portions of this privacy policy at any time.</p>`
+  },
+  disclaimer: {
+    title:'Disclaimer',
+    content:`<h1>Disclaimer</h1>
+    <div class="policy-date">Last Updated: January 2025</div>
+    <p>The information contained in this website is for general information purposes only. While we endeavour to keep the information up to date and correct, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability or availability with respect to the website or the information, products, services, or related graphics contained on the website for any purpose. Any reliance you place on such information is therefore strictly at your own risk.</p>
+    <p>In no event will we be liable for any loss or damage including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from loss of data or profits arising out of, or in connection with, the use of this website.</p>
+    <h2>External Links</h2>
+    <p>Through this website, you are able to link to other websites which are not under the control of Chamundeshwari Gold Silver & Diamond. We have no control over the nature, content and availability of those sites. The inclusion of any links does not necessarily imply a recommendation or endorse the views expressed within them.</p>
+    <h2>Website Availability</h2>
+    <p>Every effort is made to keep the website up and running smoothly. However, Chamundeshwari Gold Silver & Diamond takes no responsibility for, and will not be liable for, the website being temporarily unavailable due to technical issues beyond our control.</p>
+    <h2>Product Representation</h2>
+    <p>Actual product colors may vary from images due to screen settings and photography techniques. All weights are approximate ±0.1g. Some items may appear slightly larger or smaller than actual size due to screen defaults and photography techniques.</p>
+    <h2>Price Disclaimer</h2>
+    <p>Gold, silver and diamond prices fluctuate daily based on market rates. All prices shown on the website are indicative. Final pricing will be confirmed at the time of purchase based on the current day's market rates.</p>`
+  },
+  refund: {
+    title:'Refund Policy',
+    content:`<h1>Refund Policy</h1>
+    <div class="policy-date">Last Updated: January 2025</div>
+    <p>In case the item you have ordered has been shipped but has not yet been delivered to you, you may still cancel the order. Your refund will be processed within 7 working days once we receive the originally ordered item back from the courier.</p>
+    <h2>Eligible Refunds</h2>
+    <ul>
+      <li>Manufacturing defects reported within 7 days of delivery</li>
+      <li>Incorrect item delivered (wrong weight, karat, or design)</li>
+      <li>Items that fail to match their hallmark certification</li>
+      <li>Items damaged during transit (must be reported immediately)</li>
+    </ul>
+    <h2>Non-Eligible Refunds</h2>
+    <ul>
+      <li>Custom-made jewellery orders</li>
+      <li>Jewellery that has been worn, altered, or damaged after delivery</li>
+      <li>Items purchased during clearance or special promotions</li>
+      <li>Items without original bill and hallmark certificate</li>
+    </ul>
+    <h2>Refund Process</h2>
+    <p>Contact us within 7 days of delivery with the original bill and certificate. Bring the item to our store for inspection. Refunds are processed after quality inspection and approved within 7 working days.</p>
+    <h3>Credit Card Payments</h3>
+    <p>The credit card account will be re-credited with the refund amount within the time span stipulated by the issuing bank (typically 5-10 business days).</p>
+    <h3>Bank Transfer</h3>
+    <p>The refund amount shall be deposited into the Member's bank account within seven (7) business days after receipt and verification of the returned item.</p>
+    <h2>Contact for Refunds</h2>
+    <p>WhatsApp: +91 80505 03916 | Visit: Hebbal Surya Bakery Circle, Mysuru – 570016</p>`
+  },
+  shipping: {
+    title:'Shipping & Delivery Policy',
+    content:`<h1>Shipping &amp; Delivery Policy</h1>
+    <div class="policy-date">Last Updated: January 2025</div>
+    <p>Chamundeshwari Gold Silver & Diamond offers shipping on every order within India. Your order will be shipped with a fully secured logistics system. We request customers to inspect the delivered package for any damage or tamper before receiving or signing the receipt.</p>
+    <h2>Delivery Areas &amp; Timeframes</h2>
+    <ul>
+      <li><strong>Mysuru City:</strong> Free home delivery above ₹5,000, within 24 hours</li>
+      <li><strong>Karnataka:</strong> Insured courier delivery within 3–5 working days</li>
+      <li><strong>Pan India:</strong> Available on select items within 5–7 working days</li>
+    </ul>
+    <h2>Dispatch Time</h2>
+    <p>Packages will be dispatched within 2 working days of payment confirmation and are shipped via insured courier service.</p>
+    <h2>Shipping Fees</h2>
+    <p>Shipping fees include handling, packing fees, and postage costs. These vary based on the total weight of the package. We suggest clubbing items in one order. Separate orders will each attract separate shipping fees.</p>
+    <h2>Packaging &amp; Insurance</h2>
+    <p>Boxes are amply sized and your items are well-protected. All shipments include tamper-evident packaging with full insurance coverage equal to the invoice value.</p>
+    <h2>Tracking</h2>
+    <p>A tracking number will be shared via WhatsApp/SMS once your order is dispatched. You can track your shipment through our courier partner's website.</p>
+    <h2>Important Note</h2>
+    <p>All deliveries require an adult signature. Please ensure someone is available at the delivery address. In case of any damage or tamper, report immediately before accepting delivery.</p>`
+  },
+  cancellation: {
+    title:'Cancellation & Return Policy',
+    content:`<h1>Cancellation &amp; Return Policy</h1>
+    <div class="policy-date">Last Updated: January 2025</div>
+    <h2>Cancellation Policy</h2>
+    <p>When you are not satisfied with our product, Chamundeshwari Gold Silver & Diamond allows you to cancel your order before the product has been shipped. Your entire order amount will be refunded.</p>
+    <h3>Cancellation Timeframes</h3>
+    <ul>
+      <li><strong>Standard items:</strong> Cancellable within 24 hours of purchase before shipment</li>
+      <li><strong>Custom orders:</strong> Cancellable within 48 hours before production begins</li>
+      <li><strong>After shipment:</strong> Cancellation is not possible once shipped. You may return the product after delivery as per our return policy.</li>
+    </ul>
+    <h2>Return Policy</h2>
+    <p>If for any reason you are not entirely satisfied, Chamundeshwari Gold Silver & Diamond is glad to sort out the problem or exchange the product.</p>
+    <h3>30 Day Exchange and Money Back Policy</h3>
+    <p>If you are not satisfied with your product, you can return it within 30 days of receipt for a refund or exchange on the full invoice value. You can return any of our products except products that have been customized for you.</p>
+    <h3>Return Conditions</h3>
+    <ul>
+      <li>Items must be returned in original condition with all tags, certificates, and packaging intact</li>
+      <li>Original bill/invoice must accompany the return</li>
+      <li>Items must not show any signs of wear, damage, or alteration</li>
+      <li>Manufacturing defects accepted within 7 days of delivery</li>
+    </ul>
+    <h2>Exchange Policy</h2>
+    <p>We offer lifetime exchange on all our gold jewellery at current market rates with the original bill.</p>
+    <ul>
+      <li>Original bill and certificates required</li>
+      <li>Exchange value based on current day's gold rate</li>
+      <li>Making charges for new jewellery will apply</li>
+      <li>Silver jewellery exchange available within 30 days of purchase</li>
+    </ul>
+    <h2>Contact for Returns</h2>
+    <p>WhatsApp: +91 80505 03916 | Visit: Hebbal Surya Bakery Circle, Mysuru – 570016</p>`
+  }
+};
+
+/* ─── NAVIGATE POLICY ─── */
+function navigatePolicy(key) {
+  const policy = policyData[key];
+  if (!policy) return;
+  document.querySelectorAll('#pages > div').forEach(el => el.style.display = 'none');
+  const pDiv = document.getElementById('page-policy');
+  pDiv.style.display = 'block';
+  pDiv.innerHTML = `
+    <div class="page-hero">
+      <div class="page-hero-pattern"></div>
+      <div class="page-hero-content">
+        <div class="breadcrumb">
+          <a onclick="navigate('home')">Home</a>
+          <span class="breadcrumb-sep">/</span>
+          ${policy.title}
+        </div>
+        <h1>${policy.title}</h1>
+      </div>
+    </div>
+    <div class="policy-page">
+      ${policy.content}
+      <div style="margin-top:3rem;text-align:center">
+        <a onclick="navigate('home')" class="btn-outline-gold">← Back to Home</a>
+      </div>
+    </div>`;
+  window.scrollTo(0, 0);
+  const slug = POLICY_SLUG[key] || key;
+  history.pushState({ policy: key }, '', `/${slug}`);
+  closeMenu();
+}
+
+/* ─── NAVIGATE PAGES ─── */
+function navigate(page) {
+  document.querySelectorAll('#pages > div').forEach(el => el.style.display = 'none');
+  const target = document.getElementById('page-' + page);
+  if (target) target.style.display = 'block';
+  window.scrollTo(0, 0);
+
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  const navEl = document.getElementById('nl-' + page);
+  if (navEl) navEl.classList.add('active');
+
+  if (page === 'home')         renderHome();
+  if (page === 'about')        renderWhyGrid('aboutWhyGrid');
+  if (page === 'collections')  { buildCollFilters(); renderColl(); }
+  if (page === 'gold')         { buildGoldFilters();   renderGold(); }
+  if (page === 'silver')       { buildSilverFilters(); renderSilver(); }
+  if (page === 'diamond')      renderDiamond();
+  if (page === 'new-arrivals') renderNew();
+
+  const slug = PAGE_SLUG[page] !== undefined ? PAGE_SLUG[page] : page;
+  history.pushState({ page }, '', slug ? `/${slug}` : '/');
+
+  setTimeout(initScrollReveal, 80);
+  closeMenu();
+}
+
+/* ─── BOOT FROM URL ─── */
+function bootFromPath() {
+  const raw = window.location.pathname.replace(/^\//, '').replace(/\/$/, '');
+
+  const policyMap = {
+    'terms':'terms', 'privacy-policy':'privacy', 'disclaimer':'disclaimer',
+    'refund-policy':'refund', 'shipping-delivery':'shipping', 'cancellation-return':'cancellation',
+  };
+  if (policyMap[raw]) {
+    navigate('home');
+    navigatePolicy(policyMap[raw]);
+    return;
+  }
+
+  const page = ROUTE_MAP[raw] || 'home';
+  navigate(page);
+}
+
+/* ─── SCROLL EVENTS ─── */
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 60);
+  document.getElementById('back-top').classList.toggle('visible', window.scrollY > 400);
+  initScrollReveal();
+}, { passive: true });
+
+/* ─── SCROLL REVEAL ─── */
+function initScrollReveal() {
+  const revealEls = document.querySelectorAll('.reveal:not(.shown), .reveal-left:not(.shown), .reveal-right:not(.shown)');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('shown');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => observer.observe(el));
+}
+
+/* ─── HAMBURGER / MOBILE MENU ─── */
+function toggleMenu() {
+  document.getElementById('hamburger').classList.toggle('open');
+  document.getElementById('mobileMenu').classList.toggle('open');
+  const isOpen = document.getElementById('mobileMenu').classList.contains('open');
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+}
+function closeMenu() {
+  document.getElementById('hamburger').classList.remove('open');
+  document.getElementById('mobileMenu').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeMenu();
+});
+
+window.addEventListener('popstate', bootFromPath);
+
+window.addEventListener('load', () => {
+  const splash = document.getElementById('splashscreen');
+  setTimeout(() => {
+    splash.classList.add('splash-hidden');
+    setTimeout(() => { splash.remove(); }, 1000);
+  }, 2800);
+});
+
+bootFromPath();
+initScrollReveal();
+</script>
+</body>
+</html>
